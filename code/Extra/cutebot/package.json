@@ -20,6 +20,6 @@
   },
   "devDependencies": {
     "lucide-static": "1.54.0",
-    "puppeteer-core": "23.11.1"
+    "puppeteer-core": "25.19.0"
   }
 }

@@ -1,6 +1,6 @@
 // The exercise lists of the Gatsby templates: the side nav on exercise pages
 // (ExerciseNav) and the list on index pages (SiteMap). Which pages appear,
-// and in what order, is decided in src/lib/exercises.mjs.
+// and in what order, is decided in src/utils/exercises.mjs.
 import React from 'react';
 import Link from '@docusaurus/Link';
 import { usePluginData } from '@docusaurus/useGlobalData';
@@ -9,7 +9,7 @@ import {
   categories,
   groupByLevel,
   pagesInCategory,
-} from '@site/src/lib/exercises.mjs';
+} from '@site/src/utils/exercises.mjs';
 
 export function useExercisePages() {
   return usePluginData('exercise-index').pages;

@@ -20,7 +20,7 @@ import {
   indexListing,
   neighbours,
   pagesInCategory,
-} from '@site/src/lib/exercises.mjs';
+} from '@site/src/utils/exercises.mjs';
 
 function ExerciseLayout({ children, metadata, frontMatter, pages }) {
   const inCategory = pagesInCategory(pages, frontMatter.category);

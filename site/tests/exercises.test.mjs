@@ -6,7 +6,7 @@ import {
   indexListing,
   neighbours,
   pagesInCategory,
-} from '../src/lib/exercises.mjs';
+} from '../src/utils/exercises.mjs';
 
 // Shaped like the global data from plugins/exercise-index.js: already sorted.
 const page = (permalink, category, level, exercise) => ({

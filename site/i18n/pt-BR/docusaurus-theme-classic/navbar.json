@@ -1,0 +1,22 @@
+{
+  "item.label.Home": {
+    "message": "Início",
+    "description": "Navbar item: Home"
+  },
+  "item.label.Learn": {
+    "message": "Aprender",
+    "description": "Navbar item: Learn"
+  },
+  "item.label.Teach": {
+    "message": "Ensinar",
+    "description": "Navbar item: Teach"
+  },
+  "item.label.Make a Makerspace": {
+    "message": "Criar um Makerspace",
+    "description": "Navbar item: Make a Makerspace"
+  },
+  "item.label.About": {
+    "message": "Sobre",
+    "description": "Navbar item: About"
+  }
+}

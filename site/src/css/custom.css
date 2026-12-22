@@ -1,0 +1,51 @@
+/* Makerspace additions to the Morgan Stanley theme. */
+
+/* Hero photos, by page (PageHero heroId). */
+.mk-hero .ms-hero { background-image: url('../../static/images/circuitplaygroundexpress.jpg'); background-size: cover; background-position: center; }
+.mk-hero-home .ms-hero { background-image: url('../../static/images/circuitplaygroundexpress.jpg'); }
+.mk-hero-teach .ms-hero { background-image: url('../../static/images/chelci-beth.jpg'); }
+.mk-hero-makerspace .ms-hero { background-image: url('../../static/images/learning.jpg'); }
+.mk-hero-about .ms-hero { background-image: url('../../static/images/happy2.jpg'); }
+.mk-hero-continue .ms-hero { background-image: url('../../static/images/laughing.jpg'); }
+
+/* Homepage panels: three columns, one on small screens. */
+.mk-panels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+.mk-panels .section img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+@media (max-width: 996px) { .mk-panels { grid-template-columns: 1fr; } }
+
+/* SummaryCard */
+.summary-card dt,
+.summary-card dd { display: inline-block; }
+.summary-card dt { font-weight: bold; width: 200px; text-align: right; }
+.summary-card dt::after { content: ':'; }
+.summary-card dd { margin: 0; padding: 0.5rem; width: 400px; }
+@media (max-width: 767px) {
+  .summary-card dt,
+  .summary-card dd { display: block; }
+  .summary-card dt { width: auto; text-align: left; }
+  .summary-card dd { margin: 0 0 1rem 0; padding: 0; width: auto; }
+}
+
+/* ---------- Header: room for longer French and Portuguese labels ---------- */
+/* The language menu sits on the top row, left of search (which the preset
+   already lifts above the menu), so the menu row holds only page links. */
+@media (min-width: 997px) {
+  .navbar__items--right > .navbar__item.dropdown {
+    position: absolute;
+    top: calc(8px - 37px);
+    right: calc(14rem + 1rem);
+    margin: 0;
+    padding: 0 var(--ifm-navbar-item-padding-horizontal);
+    line-height: 32px;
+  }
+  .navbar__items--right > .navbar__item.dropdown > .navbar__link {
+    font-size: 16px;
+    border-bottom: 0;
+    padding: 0;
+    margin: 0;
+  }
+}
+/* Narrower screens: slightly smaller menu links before the mobile menu takes over. */
+@media (min-width: 997px) and (max-width: 1240px) {
+  .navbar__item.navbar__link { font-size: 18px; margin: 0 0.6rem; }
+}

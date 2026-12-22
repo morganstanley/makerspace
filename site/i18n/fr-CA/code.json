@@ -1,0 +1,38 @@
+{
+  "home.title": {
+    "message": "Construire une communauté par le code",
+    "description": "Homepage title"
+  },
+  "home.subtitle": {
+    "message": "Introduction à la programmation",
+    "description": "Homepage subtitle"
+  },
+  "home.description": {
+    "message": "Apprendre à programmer avec Circuit Playground Express",
+    "description": "Homepage meta description"
+  },
+  "home.teach.title": {
+    "message": "Enseigner",
+    "description": "Homepage section title: Teach"
+  },
+  "home.makerspace.title": {
+    "message": "Créer un Makerspace",
+    "description": "Homepage section title: Make a Makerspace"
+  },
+  "summaryCard.computer": {
+    "message": "Ordinateur",
+    "description": "SummaryCard label"
+  },
+  "summaryCard.microprocessor": {
+    "message": "Microprocesseur",
+    "description": "SummaryCard label"
+  },
+  "summaryCard.language": {
+    "message": "Langage",
+    "description": "SummaryCard label"
+  },
+  "exercise.level": {
+    "message": "Niveau",
+    "description": "Sidebar label prefix for a level"
+  }
+}

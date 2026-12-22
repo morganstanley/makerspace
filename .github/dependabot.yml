@@ -4,15 +4,25 @@
 # https://docs.github.com/github/administering-a-repository/configuration-options-for-dependency-updates
 
 version: 2
+
+registries:
+  # The Morgan Stanley Docusaurus preset comes from GitHub Packages.
+  github-packages:
+    type: npm-registry
+    url: 'https://npm.pkg.github.com'
+    token: ${{ secrets.DEPENDABOT_GITHUB_PACKAGES }}
+
 updates:
   - package-ecosystem: npm
     directory: /site
+    registries:
+      - 'github-packages'
     schedule:
       interval: 'monthly'
     groups:
-      gatsby:
+      docusaurus: # core, preset and plugins must stay on the same version
         patterns:
-          - 'gatsby*'
+          - '@docusaurus/*'
 
   - package-ecosystem: github-actions
     directory: /

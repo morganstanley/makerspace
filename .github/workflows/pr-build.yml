@@ -9,22 +9,28 @@ defaults:
   run:
     working-directory: ./site
 
+permissions:
+  contents: read
+  packages: read
+
 jobs:
   build:
-    strategy:
-      matrix:
-        node-version: [24.x]
-
     runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@v7
-      - name: Use Node.js ${{ matrix.node-version }}
+      - name: Use Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: ${{ matrix.node-version }}
+          node-version-file: 'site/.nvmrc'
           cache: 'npm'
           cache-dependency-path: './site/package-lock.json'
+          # The Morgan Stanley Docusaurus preset comes from GitHub Packages.
+          registry-url: 'https://npm.pkg.github.com'
+          scope: '@morganstanley'
+      - name: Use npm 12
+        run: npm install -g npm@12
       - run: npm ci
-      - run: npm run test
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: npm run build

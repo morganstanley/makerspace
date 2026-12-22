@@ -33,7 +33,10 @@ jobs:
       - name: Use npm 12
         run: npm install -g npm@12
       - run: npm ci
+      - run: npm test
       - run: npm run build
+      - name: Check that every live page is still built
+        run: npm run check-urls
       - name: Deploy
         uses: crazy-max/ghaction-github-pages@v5
         with:

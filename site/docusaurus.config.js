@@ -20,6 +20,7 @@ export default {
   baseUrl: '/makerspace/',
   trailingSlash: true,
   onBrokenLinks: 'throw',
+  onBrokenAnchors: 'throw',
   i18n: {
     defaultLocale: 'en-US',
     locales: ['en-US', 'fr-CA', 'pt-BR'],

@@ -1,9 +1,15 @@
 // The exercise lists of the Gatsby templates: the side nav on exercise pages
-// (ExerciseNav) and the list on index pages (SiteMap).
+// (ExerciseNav) and the list on index pages (SiteMap). Which pages appear,
+// and in what order, is decided in src/lib/exercises.mjs.
 import React from 'react';
 import Link from '@docusaurus/Link';
 import { usePluginData } from '@docusaurus/useGlobalData';
 import { translate } from '@docusaurus/Translate';
+import {
+  categories,
+  groupByLevel,
+  pagesInCategory,
+} from '@site/src/lib/exercises.mjs';
 
 export function useExercisePages() {
   return usePluginData('exercise-index').pages;
@@ -12,20 +18,30 @@ export function useExercisePages() {
 const levelLabel = (level) =>
   `${translate({ id: 'exercise.level', message: 'Level' })} ${level}`;
 
-function distinct(values) {
-  return values.filter((v, i) => values.indexOf(v) === i);
+function HeadingLinks({ headings, permalink = '' }) {
+  return (
+    <nav className="nav exercise-content-nav">
+      <ul>
+        {headings.map((h) => (
+          <li key={h.id}>
+            <Link to={`${permalink}#${h.id}`}>{h.text}</Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
 }
 
+/** The exercises of a category by level, with the current page's headings under it. */
 export function ExerciseNav({ pages, current, toc }) {
-  const levels = distinct(pages.map((p) => p.level));
   return (
     <nav className="nav exercise-nav">
-      {levels.map((level) => (
+      {groupByLevel(pages).map(({ level, pages: inLevel }) => (
         <div key={`level-${level}`}>
           {level !== null && <h3>{levelLabel(level)}</h3>}
           <ul>
-            {pages
-              .filter((p) => p.level === level && p.exercise !== null)
+            {inLevel
+              .filter((p) => p.exercise !== null)
               .map((p) => {
                 const isCurrent = p.permalink === current;
                 return (
@@ -34,15 +50,7 @@ export function ExerciseNav({ pages, current, toc }) {
                       {p.exercise} ) {p.title}
                     </Link>
                     {isCurrent && toc.length > 0 && (
-                      <nav className="nav exercise-content-nav">
-                        <ul>
-                          {toc.map((item) => (
-                            <li key={item.id}>
-                              <Link to={`#${item.id}`}>{item.text}</Link>
-                            </li>
-                          ))}
-                        </ul>
-                      </nav>
+                      <HeadingLinks headings={toc} />
                     )}
                   </li>
                 );
@@ -54,47 +62,34 @@ export function ExerciseNav({ pages, current, toc }) {
   );
 }
 
+/** Every page by category and level, each with its headings. */
 export function SiteMap({ pages }) {
-  const categories = distinct(
-    pages.map((p) => p.category).filter((c) => c !== null)
-  );
-  return categories.map((category) => {
-    const inCategory = pages.filter((p) => p.category === category);
-    const levels = distinct(inCategory.map((p) => p.level));
-    return (
-      <React.Fragment key={category}>
-        <h2>{category}</h2>
-        <nav className="nav exercise-nav">
-          {levels.map((level) => (
+  return categories(pages).map((category) => (
+    <React.Fragment key={category}>
+      <h2>{category}</h2>
+      <nav className="nav exercise-nav">
+        {groupByLevel(pagesInCategory(pages, category)).map(
+          ({ level, pages: inLevel }) => (
             <div key={`level-${level}`}>
               {level !== null && <h3>{levelLabel(level)}</h3>}
               <ul>
-                {inCategory
-                  .filter((p) => p.level === level)
-                  .map((p) => (
-                    <li key={p.permalink}>
-                      <Link to={p.permalink}>
-                        {p.exercise !== null ? `${p.exercise} ) ` : ''}
-                        {p.title}
-                      </Link>
-                      <nav className="nav exercise-content-nav">
-                        <ul>
-                          {p.headings.map((h) => (
-                            <li key={h.id}>
-                              <Link to={`${p.permalink}#${h.id}`}>
-                                {h.text}
-                              </Link>
-                            </li>
-                          ))}
-                        </ul>
-                      </nav>
-                    </li>
-                  ))}
+                {inLevel.map((p) => (
+                  <li key={p.permalink}>
+                    <Link to={p.permalink}>
+                      {p.exercise !== null ? `${p.exercise} ) ` : ''}
+                      {p.title}
+                    </Link>
+                    <HeadingLinks
+                      headings={p.headings}
+                      permalink={p.permalink}
+                    />
+                  </li>
+                ))}
               </ul>
             </div>
-          ))}
-        </nav>
-      </React.Fragment>
-    );
-  });
+          )
+        )}
+      </nav>
+    </React.Fragment>
+  ));
 }

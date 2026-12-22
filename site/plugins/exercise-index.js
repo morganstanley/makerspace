@@ -3,39 +3,7 @@
 // index pages can list them the way the Gatsby site's GraphQL queries did.
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import GithubSlugger from 'github-slugger';
-
-// Top-level headings (## if any, otherwise ###), skipping fenced code, with
-// the same anchor ids Docusaurus generates.
-function extractHeadings(source) {
-  const lines = source.replace(/^---\n[\s\S]*?\n---\n/, '').split('\n');
-  const found = [];
-  let inFence = false;
-  for (const line of lines) {
-    if (/^\s*(```|~~~)/.test(line)) inFence = !inFence;
-    if (inFence) continue;
-    const m = /^(#{2,3})\s+(.+?)\s*#*\s*$/.exec(line);
-    if (m) found.push({ level: m[1].length, text: m[2] });
-  }
-  const top = Math.min(...found.map((h) => h.level));
-  const slugger = new GithubSlugger();
-  return found
-    .map((h) => {
-      const explicit = /\{#([^}]+)\}$/.exec(h.text);
-      const text = h.text
-        .replace(/\s*\{#[^}]+\}$/, '')
-        .replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1') // links and images: keep the text
-        .replace(/<[^>]+>/g, '')
-        .replace(/[`*_]/g, '');
-      return {
-        level: h.level,
-        text,
-        id: explicit ? explicit[1] : slugger.slug(text),
-      };
-    })
-    .filter((h) => h.level === top)
-    .map(({ text, id }) => ({ text, id }));
-}
+import { extractHeadings, sortPages } from './headings.mjs';
 
 export default function exerciseIndexPlugin(context) {
   return {
@@ -65,14 +33,7 @@ export default function exerciseIndexPlugin(context) {
           };
         })
       );
-      // As the Gatsby queries did: by level, then exercise number (missing values last).
-      const key = (v) =>
-        v === null || v === '' ? Number.MAX_SAFE_INTEGER : Number(v);
-      pages.sort(
-        (a, b) =>
-          key(a.level) - key(b.level) || key(a.exercise) - key(b.exercise)
-      );
-      actions.setGlobalData({ pages });
+      actions.setGlobalData({ pages: sortPages(pages) });
     },
   };
 }

@@ -35,7 +35,9 @@
     "serve": "docusaurus serve",
     "clear": "docusaurus clear",
     "format": "prettier --write \"**/*.{js,jsx,json,md}\"",
-    "write-translations": "docusaurus write-translations"
+    "write-translations": "docusaurus write-translations",
+    "test": "node --test tests/",
+    "check-urls": "node scripts/check-urls.mjs"
   },
   "devDependencies": {
     "prettier": "^3.10.1"

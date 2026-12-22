@@ -16,15 +16,15 @@ import {
   SiteMap,
   useExercisePages,
 } from '@site/src/components/exercises';
+import {
+  indexListing,
+  neighbours,
+  pagesInCategory,
+} from '@site/src/lib/exercises.mjs';
 
 function ExerciseLayout({ children, metadata, frontMatter, pages }) {
-  const inCategory = pages.filter(
-    (p) => p.category === (frontMatter.category ?? null)
-  );
-  const index = inCategory.findIndex((p) => p.permalink === metadata.permalink);
-  const previous = index > 0 ? inCategory[index - 1] : null;
-  const next =
-    index >= 0 && index < inCategory.length - 1 ? inCategory[index + 1] : null;
+  const inCategory = pagesInCategory(pages, frontMatter.category);
+  const { previous, next } = neighbours(pages, metadata.permalink);
   const current = pages.find((p) => p.permalink === metadata.permalink);
   const exerciseWord = translate({
     id: 'exercise.exercise',
@@ -88,12 +88,10 @@ export default function DocItemLayout({ children }) {
   }
   const isIndex = /(^|\/)index$/.test(metadata.id);
   const listed = isIndex
-    ? pages.filter(
-        (p) =>
-          p.category === (frontMatter.category ?? null) &&
-          p.level === (frontMatter.level ?? null) &&
-          p.exercise !== null
-      )
+    ? indexListing(pages, {
+        category: frontMatter.category,
+        level: frontMatter.level,
+      })
     : [];
   return (
     <>

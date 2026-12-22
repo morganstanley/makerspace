@@ -28,6 +28,16 @@ Then load [http://localhost:3000/makerspace/](http://localhost:3000/makerspace/)
 | `npm run serve` | Serve the production build |
 | `npm run write-translations` | Add new interface strings to the `i18n/<locale>/` JSON files |
 | `npm run format` | Format code with Prettier |
+| `npm test` | Unit tests (`tests/*.test.mjs`) |
+| `npm run check-urls` | After a build: check that every page in `tests/urls.txt` was built |
+
+### Tests
+
+CI runs these on every pull request and before each deploy:
+
+- `npm test` runs the unit tests with Node's built-in test runner. They cover heading extraction and page order (`plugins/headings.mjs`), and how the exercise lists, the level groups and the previous/next links are chosen (`src/lib/exercises.mjs`).
+- `npm run build` fails on a broken link, anchor or image, or on a page that doesn't compile, in any language.
+- `npm run check-urls` fails if a page listed in `tests/urls.txt` is missing from the build, so moving or renaming a page can't silently break links to it. When you add a page, add its URL to the list once it's live.
 
 ### Where content lives
 

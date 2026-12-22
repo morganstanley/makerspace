@@ -1,6 +1,7 @@
-// Adds the makerspace shortcodes to the Morgan Stanley ones.
+// The Gatsby site's MDX shortcodes: Hero, Link and SummaryCard.
 import MDXComponents from '@theme-original/MDXComponents';
-import PageHero from '@site/src/components/PageHero';
+import Link from '@docusaurus/Link';
+import Hero from '@site/src/components/Hero';
 import SummaryCard from '@site/src/components/SummaryCard';
 
-export default { ...MDXComponents, PageHero, SummaryCard };
+export default { ...MDXComponents, Hero, Link, SummaryCard };

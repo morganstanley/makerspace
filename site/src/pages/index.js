@@ -1,45 +1,62 @@
+// The Gatsby home template: the title Hero, then three full-screen panels.
 import React from 'react';
+import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
-import useBaseUrl from '@docusaurus/useBaseUrl';
-import Translate, { translate } from '@docusaurus/Translate';
-import { ButtonLink, Section } from '@morganstanley/docusaurus-preset-ms-gh-pages/components';
-import PageHero from '@site/src/components/PageHero';
+import { translate } from '@docusaurus/Translate';
+import Hero from '@site/src/components/Hero';
 
-function Panel({ image, title, to, children }) {
+function Panel({ className, title, to, children }) {
   return (
-    <Section title={title} image={useBaseUrl(image)}>
-      <p>{children}</p>
-      <ButtonLink href={to} text={title} />
-    </Section>
+    <article className={`hero ${className}`}>
+      <div className="pane">
+        <header className="content">
+          <h2>
+            <span className="cpx-title">
+              <Link to={to}>{title}</Link>
+            </span>
+          </h2>
+        </header>
+        <section className="content">
+          <span className="cpx-title">{children}</span>
+        </section>
+      </div>
+    </article>
   );
 }
 
 export default function Home() {
+  const title = translate({
+    id: 'home.title',
+    message: 'Building Community Through Code',
+  });
   return (
     <Layout
-      description={translate({ id: 'home.description', message: 'Learn to code with Circuit Playground Express' })}
+      title={title}
+      description={translate({
+        id: 'home.description',
+        message: 'Learn to code with Circuit Playground Express',
+      })}
     >
-      <main className="container ms-page home-main">
-        <PageHero
-          heroId="home"
-          title={translate({ id: 'home.title', message: 'Building Community Through Code' })}
-          subtitle={translate({ id: 'home.subtitle', message: 'Intro to Programming' })}
-        />
-        <div className="mk-panels">
-          <Panel image="/images/student-computer.jpg" title="Learn to code" to="/exercises/">
-            An interactive introduction to coding. Learn the basics through simple exercises designed
-            to inspire.
+      <main className="body-main">
+        <div className="home-main">
+          <Hero
+            title={title}
+            subtitle={translate({
+              id: 'home.subtitle',
+              message: 'Intro to Programming',
+            })}
+          />
+          <Panel className="hero-learn" title="Learn to code" to="/exercises/">
+            An interactive introduction to coding. Learn the basics through
+            simple exercises designed to inspire.
+          </Panel>
+          <Panel className="hero-teach" title="Teach" to="/teach/">
+            Learn how to encourage and inspire young coders as a volunteer in a
+            CPX Training Workshop.
           </Panel>
           <Panel
-            image="/images/chelci-beth.jpg"
-            title={translate({ id: 'home.teach.title', message: 'Teach' })}
-            to="/teach/"
-          >
-            Learn how to encourage and inspire young coders as a volunteer in a CPX Training Workshop.
-          </Panel>
-          <Panel
-            image="/images/teacher-student.jpg"
-            title={translate({ id: 'home.makerspace.title', message: 'Make a Makerspace' })}
+            className="hero-make-a-makerspace"
+            title="Make a Makerspace"
             to="/makerspace/"
           >
             Learn what it takes to create a Makerspace for your community.

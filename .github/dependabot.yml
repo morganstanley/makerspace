@@ -5,18 +5,9 @@
 
 version: 2
 
-registries:
-  # The Morgan Stanley Docusaurus preset comes from GitHub Packages.
-  github-packages:
-    type: npm-registry
-    url: 'https://npm.pkg.github.com'
-    token: ${{ secrets.DEPENDABOT_GITHUB_PACKAGES }}
-
 updates:
   - package-ecosystem: npm
     directory: /site
-    registries:
-      - 'github-packages'
     schedule:
       interval: 'monthly'
     groups:

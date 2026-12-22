@@ -17,19 +17,28 @@ export default function SummaryCard({ name, computerType, mpType, language }) {
       <dl>
         {computerType && (
           <SummaryRow
-            term={translate({ id: 'summaryCard.computer', message: 'Computer' })}
+            term={translate({
+              id: 'summaryCard.computer',
+              message: 'Computer',
+            })}
             definition={computerType}
           />
         )}
         {mpType && (
           <SummaryRow
-            term={translate({ id: 'summaryCard.microprocessor', message: 'Microprocessor' })}
+            term={translate({
+              id: 'summaryCard.microprocessor',
+              message: 'Microprocessor',
+            })}
             definition={mpType}
           />
         )}
         {language && (
           <SummaryRow
-            term={translate({ id: 'summaryCard.language', message: 'Language' })}
+            term={translate({
+              id: 'summaryCard.language',
+              message: 'Language',
+            })}
             definition={language}
           />
         )}

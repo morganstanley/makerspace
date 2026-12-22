@@ -1,23 +1,39 @@
 {
-  "home.title": {
-    "message": "Construire une communauté par le code",
-    "description": "Homepage title"
+  "nav.learn": {
+    "message": "Apprendre",
+    "description": "Header link: Learn"
   },
-  "home.subtitle": {
-    "message": "Introduction à la programmation",
-    "description": "Homepage subtitle"
-  },
-  "home.description": {
-    "message": "Apprendre à programmer avec Circuit Playground Express",
-    "description": "Homepage meta description"
-  },
-  "home.teach.title": {
+  "nav.teach": {
     "message": "Enseigner",
-    "description": "Homepage section title: Teach"
+    "description": "Header link: Teach"
   },
-  "home.makerspace.title": {
+  "nav.makerspace": {
     "message": "Créer un Makerspace",
-    "description": "Homepage section title: Make a Makerspace"
+    "description": "Header link: Make a Makerspace"
+  },
+  "nav.about": {
+    "message": "À Propos",
+    "description": "Header link: About"
+  },
+  "nav.language": {
+    "message": "Langue",
+    "description": "Label of the language menu"
+  },
+  "footer.message": {
+    "message": "Merci ! Nous espérons que vous avez trouvé ce que vous cherchiez. N'hésitez pas à contribuer via",
+    "description": "Footer text before the GitHub link"
+  },
+  "footer.github": {
+    "message": "GitHub",
+    "description": "Footer link to GitHub"
+  },
+  "exercise.level": {
+    "message": "Niveau",
+    "description": "Heading prefix: Level N"
+  },
+  "exercise.exercise": {
+    "message": "Exercice",
+    "description": "Previous/next link prefix: Exercise N"
   },
   "summaryCard.computer": {
     "message": "Ordinateur",
@@ -31,8 +47,24 @@
     "message": "Langage",
     "description": "SummaryCard label"
   },
-  "exercise.level": {
-    "message": "Niveau",
-    "description": "Sidebar label prefix for a level"
+  "notFound.title": {
+    "message": "404 Introuvable",
+    "description": "404 page heading"
+  },
+  "notFound.message": {
+    "message": "Désolé, l'URL que vous recherchez semble manquante. Consultez le plan du site ci-dessous pour trouver votre page.",
+    "description": "404 page text"
+  },
+  "home.title": {
+    "message": "Construire une communauté par le code",
+    "description": "Homepage title"
+  },
+  "home.subtitle": {
+    "message": "Introduction à la programmation",
+    "description": "Homepage subtitle"
+  },
+  "home.description": {
+    "message": "Apprendre à programmer avec Circuit Playground Express",
+    "description": "Homepage meta description"
   }
 }

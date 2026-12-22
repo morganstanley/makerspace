@@ -1,23 +1,39 @@
 {
-  "home.title": {
-    "message": "Construindo comunidade através do código",
-    "description": "Homepage title"
+  "nav.learn": {
+    "message": "Aprender",
+    "description": "Header link: Learn"
   },
-  "home.subtitle": {
-    "message": "Introdução à programação",
-    "description": "Homepage subtitle"
-  },
-  "home.description": {
-    "message": "Aprenda a programar com o Circuit Playground Express",
-    "description": "Homepage meta description"
-  },
-  "home.teach.title": {
+  "nav.teach": {
     "message": "Ensinar",
-    "description": "Homepage section title: Teach"
+    "description": "Header link: Teach"
   },
-  "home.makerspace.title": {
+  "nav.makerspace": {
     "message": "Criar um Makerspace",
-    "description": "Homepage section title: Make a Makerspace"
+    "description": "Header link: Make a Makerspace"
+  },
+  "nav.about": {
+    "message": "Sobre",
+    "description": "Header link: About"
+  },
+  "nav.language": {
+    "message": "Idioma",
+    "description": "Label of the language menu"
+  },
+  "footer.message": {
+    "message": "Obrigado! Esperamos que você tenha encontrado o que procurava. Sinta-se à vontade para contribuir via",
+    "description": "Footer text before the GitHub link"
+  },
+  "footer.github": {
+    "message": "GitHub",
+    "description": "Footer link to GitHub"
+  },
+  "exercise.level": {
+    "message": "Nível",
+    "description": "Heading prefix: Level N"
+  },
+  "exercise.exercise": {
+    "message": "Exercício",
+    "description": "Previous/next link prefix: Exercise N"
   },
   "summaryCard.computer": {
     "message": "Computador",
@@ -31,8 +47,24 @@
     "message": "Linguagem",
     "description": "SummaryCard label"
   },
-  "exercise.level": {
-    "message": "Nível",
-    "description": "Sidebar label prefix for a level"
+  "notFound.title": {
+    "message": "404 Não Encontrado",
+    "description": "404 page heading"
+  },
+  "notFound.message": {
+    "message": "Desculpe, a URL que você está procurando parece estar faltando. Confira o mapa do site abaixo para encontrar sua página.",
+    "description": "404 page text"
+  },
+  "home.title": {
+    "message": "Construindo comunidade através do código",
+    "description": "Homepage title"
+  },
+  "home.subtitle": {
+    "message": "Introdução à programação",
+    "description": "Homepage subtitle"
+  },
+  "home.description": {
+    "message": "Aprenda a programar com o Circuit Playground Express",
+    "description": "Homepage meta description"
   }
 }

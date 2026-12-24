@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-US" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-makecode/intro/E4/index" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.2">
+<title data-rh="true">Light Sensor | Level 1 | Exercise 4 | Makerspace by Morgan Stanley</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://morganstanley.github.io/makerspace/exercises/makecode/intro/E4/"><meta data-rh="true" property="og:locale" content="en_US"><meta data-rh="true" property="og:locale:alternate" content="fr_CA"><meta data-rh="true" property="og:locale:alternate" content="pt_BR"><meta data-rh="true" name="docusaurus_locale" content="en-US"><meta data-rh="true" name="docsearch:language" content="en-US"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="description" content="Let&#x27;s dig into the details of using the light sensor!"><meta data-rh="true" property="og:description" content="Let&#x27;s dig into the details of using the light sensor!"><meta data-rh="true" property="og:title" content="Light Sensor | Level 1 | Exercise 4 | Makerspace by Morgan Stanley"><link data-rh="true" rel="icon" href="/makerspace/favicon.ico"><link data-rh="true" rel="canonical" href="https://morganstanley.github.io/makerspace/exercises/makecode/intro/E4/"><link data-rh="true" rel="alternate" href="https://morganstanley.github.io/makerspace/exercises/makecode/intro/E4/" hreflang="en-US"><link data-rh="true" rel="alternate" href="https://morganstanley.github.io/makerspace/fr-CA/exercises/makecode/intro/E4/" hreflang="fr-CA"><link data-rh="true" rel="alternate" href="https://morganstanley.github.io/makerspace/pt-BR/exercises/makecode/intro/E4/" hreflang="pt-BR"><link data-rh="true" rel="alternate" href="https://morganstanley.github.io/makerspace/exercises/makecode/intro/E4/" hreflang="x-default"><link rel="stylesheet" href="/makerspace/assets/css/styles.3f244bbb.css">
+<script src="/makerspace/assets/js/runtime~main.59dd3a46.js" defer="defer"></script>
+<script src="/makerspace/assets/js/main.9fb51616.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>document.documentElement.setAttribute("data-theme","light"),document.documentElement.setAttribute("data-theme-choice","light"),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><header class="header-main"><div class="content"><h1><a class="logo-link" href="/makerspace/">Makerspace</a></h1><div class="header-nav"><div class="header-nav-controls"><ul><li><a class="nav-link" href="/makerspace/exercises/">Learn</a></li><li><a class="nav-link" href="/makerspace/teach/">Teach</a></li><li><a class="nav-link" href="/makerspace/makerspace/">Make a Makerspace</a></li><li><a class="nav-link" href="/makerspace/about/">About</a></li></ul><label class="language-selector"><select aria-label="Language"><option value="en-US" selected="">English</option><option value="fr-CA">Français</option><option value="pt-BR">Português</option></select></label></div></div></div></header><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><main class="body-main"><article class="exercise-main content"><nav class="nav exercise-nav"><div><h3>Level 1</h3><ul><li class=""><a href="/makerspace/exercises/makecode/intro/E1/">1<!-- --> ) <!-- -->Introduction</a></li><li class=""><a href="/makerspace/exercises/makecode/intro/E2/">2<!-- --> ) <!-- -->Basics and Variables</a></li><li class=""><a href="/makerspace/exercises/makecode/intro/E3/">3<!-- --> ) <!-- -->Loops and Temp</a></li><li class="current"><a href="/makerspace/exercises/makecode/intro/E4/">4<!-- --> ) <!-- -->Light Sensor</a><nav class="nav exercise-content-nav"><ul><li><a href="#what-are-light-sensors">What are light sensors?</a></li></ul></nav></li><li class=""><a href="/makerspace/exercises/makecode/intro/E5/">5<!-- --> ) <!-- -->Touch Sensor</a></li><li class=""><a href="/makerspace/exercises/makecode/intro/E6/">6<!-- --> ) <!-- -->Project</a></li></ul></div><div><ul></ul></div></nav><div class="exercise-content"><header><h2>Light Sensor</h2></header><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-are-light-sensors">What are light sensors?<a href="#what-are-light-sensors" class="hash-link" aria-label="Direct link to What are light sensors?" title="Direct link to What are light sensors?" translate="no">​</a></h3>
+<p>Where do you see light sensors being used?</p>
+<p>The input from light sensor can be used to do many things like turn on a light automatically or turn off a light.</p>
+<p>Project: Sense the Light in the room and change the color of LED pixels based on the color of light.</p>
+<p>A device that can sense the amount of light in a room.
+Assignment:</p>
+<ul>
+<li class="">If the light sensor reading is below 50 turn all neo pixels color to gray.</li>
+<li class="">If light sensor readout is above 175 turn all neo pixels to yellow.</li>
+<li class="">If light sensor readout is anything else all neo pixels to light blue.
+Objective: Explore Light Sensor from the above assignment.</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="e3-1" src="/makerspace/assets/images/e4-1-4fd34086d4a4f80804b1ad342094fffd.png" width="1221" height="765" class="img_ev3q">
+<img decoding="async" loading="lazy" alt="e3-2" src="/makerspace/assets/images/e4-2-f773ca3cd2a5d9302686e84a452450df.png" width="1222" height="764" class="img_ev3q">
+<img decoding="async" loading="lazy" alt="e3-3" src="/makerspace/assets/images/e4-3-1a01c3aed0948f48b2f5b4823bd6a33d.png" width="1218" height="765" class="img_ev3q">
+<img decoding="async" loading="lazy" alt="e3-4" src="/makerspace/assets/images/e4-4-d6babbc3c391701ea1cfc415716c96a9.png" width="1227" height="765" class="img_ev3q">
+<img decoding="async" loading="lazy" alt="e3-5" src="/makerspace/assets/images/e4-5-f68c60fd78f73fe4b22460997c08b21c.png" width="1223" height="762" class="img_ev3q">
+<img decoding="async" loading="lazy" alt="e3-6" src="/makerspace/assets/images/e4-6-2c6105224aec0ef3b13769887d0dfdb8.png" width="1232" height="770" class="img_ev3q">
+<img decoding="async" loading="lazy" alt="e3-7" src="/makerspace/assets/images/e4-7-4bcd7447a7eebcf5010e353ff07ae9ca.png" width="1223" height="768" class="img_ev3q">
+<img decoding="async" loading="lazy" alt="e3-8" src="/makerspace/assets/images/e4-8-a950fea5f88ca3a0b66f747a278aae44.png" width="1222" height="766" class="img_ev3q">
+<img decoding="async" loading="lazy" alt="e3-9" src="/makerspace/assets/images/e4-9-1695bae94b05f48cdeb9da49b432ab86.png" width="1224" height="761" class="img_ev3q">
+<img decoding="async" loading="lazy" alt="e3-10" src="/makerspace/assets/images/e4-10-06a998dcd5c555c63c0383f1ffcdcb35.png" width="1221" height="766" class="img_ev3q">
+<img decoding="async" loading="lazy" alt="e3-11" src="/makerspace/assets/images/e4-11-05afd1a79431b48ce69746e80f098bb6.png" width="1213" height="777" class="img_ev3q">
+<img decoding="async" loading="lazy" alt="e3-12" src="/makerspace/assets/images/e4-12-ee7d3931546c80ad49b34bbc2fe9525e.png" width="1122" height="765" class="img_ev3q">
+<img decoding="async" loading="lazy" alt="e3-13" src="/makerspace/assets/images/e4-13-b0032df684426e317ce250d9b1a9ff7b.png" width="1229" height="571" class="img_ev3q">
+<img decoding="async" loading="lazy" alt="e3-14" src="/makerspace/assets/images/e4-14-25343ab70b38261beb1ff59f07d79b91.png" width="456" height="396" class="img_ev3q"></p>
+<p>Try taking CPX:</p>
+<ul>
+<li class="">dark places like a closet.</li>
+<li class="">moderately lighted place like in a room with lights ON.</li>
+<li class="">closer to a lamp where it is bright and see how pixels change colors.</li>
+</ul>
+<p>Take it further: Modify the light sensor program to run only when Button A is clicked. Hint, use On Button block from INPUT Blocks.</p>
+<ul>
+<li class="">Make the program run only once per click.</li>
+<li class="">Make the lights change color based on the light level WITHOUT using if-else-block and color the pixels directly.</li>
+</ul></div></article><nav class="content"><ul class="exercise-nav"><li><a rel="prev" href="/makerspace/exercises/makecode/intro/E3/">← <!-- -->Exercise 3 | Loops and Temp</a></li><li><a rel="next" href="/makerspace/exercises/makecode/intro/E5/">Exercise 5 | Touch Sensor<!-- --> →</a></li></ul></nav></main></div><footer class="footer-main"><div class="content">Thanks! We hope you found what you are looking for. Please feel free to contribute via<!-- --> <a href="https://github.com/MorganStanley/cpx-training" target="_blank" rel="noreferrer">GitHub</a>.</div></footer></div>
+</body>
+</html>

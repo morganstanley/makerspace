@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr-CA" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-makecode/robotics/E6/index" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.2">
+<title data-rh="true">Robot Assembly | Niveau 3 | Exercice 6 | Makerspace by Morgan Stanley</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://morganstanley.github.io/makerspace/fr-CA/exercises/makecode/robotics/E6/"><meta data-rh="true" property="og:locale" content="fr_CA"><meta data-rh="true" property="og:locale:alternate" content="en_US"><meta data-rh="true" property="og:locale:alternate" content="pt_BR"><meta data-rh="true" name="docusaurus_locale" content="fr-CA"><meta data-rh="true" name="docsearch:language" content="fr-CA"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="description" content="Putting it all together, and final code"><meta data-rh="true" property="og:description" content="Putting it all together, and final code"><meta data-rh="true" property="og:title" content="Robot Assembly | Niveau 3 | Exercice 6 | Makerspace by Morgan Stanley"><link data-rh="true" rel="icon" href="/makerspace/fr-CA/favicon.ico"><link data-rh="true" rel="canonical" href="https://morganstanley.github.io/makerspace/fr-CA/exercises/makecode/robotics/E6/"><link data-rh="true" rel="alternate" href="https://morganstanley.github.io/makerspace/exercises/makecode/robotics/E6/" hreflang="en-US"><link data-rh="true" rel="alternate" href="https://morganstanley.github.io/makerspace/fr-CA/exercises/makecode/robotics/E6/" hreflang="fr-CA"><link data-rh="true" rel="alternate" href="https://morganstanley.github.io/makerspace/pt-BR/exercises/makecode/robotics/E6/" hreflang="pt-BR"><link data-rh="true" rel="alternate" href="https://morganstanley.github.io/makerspace/exercises/makecode/robotics/E6/" hreflang="x-default"><link rel="stylesheet" href="/makerspace/fr-CA/assets/css/styles.4335dbfa.css">
+<script src="/makerspace/fr-CA/assets/js/runtime~main.dc9a96ee.js" defer="defer"></script>
+<script src="/makerspace/fr-CA/assets/js/main.161f9838.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>document.documentElement.setAttribute("data-theme","light"),document.documentElement.setAttribute("data-theme-choice","light"),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Aller au contenu principal"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Aller au contenu principal</a></div><header class="header-main"><div class="content"><h1><a class="logo-link" href="/makerspace/fr-CA/">Makerspace</a></h1><div class="header-nav"><div class="header-nav-controls"><ul><li><a class="nav-link" href="/makerspace/fr-CA/exercises/">Apprendre</a></li><li><a class="nav-link" href="/makerspace/fr-CA/teach/">Enseigner</a></li><li><a class="nav-link" href="/makerspace/fr-CA/makerspace/">Créer un Makerspace</a></li><li><a class="nav-link" href="/makerspace/fr-CA/about/">À Propos</a></li></ul><label class="language-selector"><select aria-label="Langue"><option value="en-US">English</option><option value="fr-CA" selected="">Français</option><option value="pt-BR">Português</option></select></label></div></div></div></header><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><main class="body-main"><article class="exercise-main content"><nav class="nav exercise-nav"><div><h3>Niveau 3</h3><ul><li class=""><a href="/makerspace/fr-CA/exercises/makecode/robotics/E1/">1<!-- --> ) <!-- -->Introduction to MakeCode Raspberry Pi and CPX</a></li><li class=""><a href="/makerspace/fr-CA/exercises/makecode/robotics/E2/">2<!-- --> ) <!-- -->Variables and Logic Blocks</a></li><li class=""><a href="/makerspace/fr-CA/exercises/makecode/robotics/E3/">3<!-- --> ) <!-- -->Loops and Temp</a></li><li class=""><a href="/makerspace/fr-CA/exercises/makecode/robotics/E4/">4<!-- --> ) <!-- -->Infrared</a></li><li class=""><a href="/makerspace/fr-CA/exercises/makecode/robotics/E5/">5<!-- --> ) <!-- -->Crickit</a></li><li class="current"><a href="/makerspace/fr-CA/exercises/makecode/robotics/E6/">6<!-- --> ) <!-- -->Robot Assembly</a></li><li class=""><a href="/makerspace/fr-CA/exercises/makecode/robotics/E7/">7<!-- --> ) <!-- -->Functions</a></li></ul></div><div><h3>Niveau 4</h3><ul><li class=""><a href="/makerspace/fr-CA/exercises/circuitpython/robotics/E1/">1<!-- --> ) <!-- -->Blinky</a></li><li class=""><a href="/makerspace/fr-CA/exercises/circuitpython/robotics/E2/">2<!-- --> ) <!-- -->Color Wheel</a></li><li class=""><a href="/makerspace/fr-CA/exercises/circuitpython/robotics/E3/">3<!-- --> ) <!-- -->Sounds</a></li><li class=""><a href="/makerspace/fr-CA/exercises/circuitpython/robotics/E4/">4<!-- --> ) <!-- -->Touch and Serial</a></li><li class=""><a href="/makerspace/fr-CA/exercises/circuitpython/robotics/E5/">5<!-- --> ) <!-- -->Buttons</a></li><li class=""><a href="/makerspace/fr-CA/exercises/circuitpython/robotics/E6/">6<!-- --> ) <!-- -->Variables</a></li><li class=""><a href="/makerspace/fr-CA/exercises/circuitpython/robotics/E7/">7<!-- --> ) <!-- -->Loops and Lists</a></li><li class=""><a href="/makerspace/fr-CA/exercises/circuitpython/robotics/E8/">8<!-- --> ) <!-- -->Bluetooth</a></li><li class=""><a href="/makerspace/fr-CA/exercises/circuitpython/robotics/E9/">9<!-- --> ) <!-- -->Accelerometer</a></li><li class=""><a href="/makerspace/fr-CA/exercises/circuitpython/robotics/E10/">10<!-- --> ) <!-- -->Functions</a></li><li class=""><a href="/makerspace/fr-CA/exercises/circuitpython/robotics/E11/">11<!-- --> ) <!-- -->Light Sensor</a></li><li class=""><a href="/makerspace/fr-CA/exercises/circuitpython/robotics/E12/">12<!-- --> ) <!-- -->Crickit &amp; Servos</a></li><li class=""><a href="/makerspace/fr-CA/exercises/circuitpython/robotics/E13/">13<!-- --> ) <!-- -->Robot Assembly</a></li><li class=""><a href="/makerspace/fr-CA/exercises/circuitpython/robotics/E14/">14<!-- --> ) <!-- -->Robot Programming</a></li></ul></div></nav><div class="exercise-content"><header><h2>Robot Assembly</h2></header><header><h1>Assembly Video</h1></header>
+<p><a href="https://video.morganstanley.com/#/videos/502f9fb8-00cc-4b84-950d-110df6d1edc4" target="_blank" rel="noopener noreferrer" class="">Assembly Walkthrough</a></p>
+<p><img decoding="async" loading="lazy" src="/makerspace/fr-CA/assets/images/Lesson55-be93416b9f7e829b86378782d04ecf42.png" width="806" height="454" class="img_ev3q"></p>
+<p><strong>Supplies Needed:</strong></p>
+<ul>
+<li class="">Battery pack</li>
+<li class="">3 AA batteries</li>
+<li class="">CPX microchip</li>
+<li class="">Crickit</li>
+<li class="">2 Motors</li>
+<li class="">2 Wheels</li>
+<li class="">Robot Chassis</li>
+<li class="">4 Long M3 Bolts + Nuts</li>
+<li class="">4 Short M3 Bolts + Nuts</li>
+<li class="">3 Black Nylon Spacers, Screws, and Nuts</li>
+</ul>
+<p><img decoding="async" loading="lazy" src="/makerspace/fr-CA/assets/images/Assembly0-bb53580d6f56d5d71aa2f40ed1b34de0.jpg" width="284" height="378" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" src="/makerspace/fr-CA/assets/images/Assembly1-5d858415d45e6f00987564fb586a0ce2.jpg" width="284" height="378" class="img_ev3q"></p>
+<h1>Attach Motors</h1>
+<ul>
+<li class="">Attach one motor to each side</li>
+<li class="">Use M3 X 30 MM screws and M3 nuts (Small box).</li>
+<li class="">Thread Motor Wires up through chassis</li>
+<li class="">Attach caster wheels</li>
+<li class="">Attach caster wheels to each side</li>
+<li class="">Use M3 X 16 MM screws and M3 nuts (Big box)</li>
+</ul>
+<p><img decoding="async" loading="lazy" src="/makerspace/fr-CA/assets/images/Assembly2-b962bd9add16700bd481cb7f01d260d5.jpg" width="414" height="552" class="img_ev3q"></p>
+<h1>Robot Assembly – Attaching CPX to Crickit</h1>
+<ul>
+<li class="">Attach CPX to Crickit</li>
+<li class="">Use the metal spacers and screws (inside of Crickit bag)</li>
+<li class="">The micro USB on the CPX should align with the power supply of the Crickit</li>
+</ul>
+<p><img decoding="async" loading="lazy" src="/makerspace/fr-CA/assets/images/Assembly3-875a64f8c02ada13388531a54f6f137f.jpg" width="582" height="437" class="img_ev3q"></p>
+<h1>Robot Assembly – Attaching CPX / Crickit to Robot Body</h1>
+<ul>
+<li class="">Attach CPX / Crickit to Robot Body</li>
+<li class="">Nylon spacers male to female (M3X20 mm)</li>
+<li class="">Nylon screws (M3 X 12 mm)</li>
+<li class="">Nylon nuts (M3)</li>
+</ul>
+<p><img decoding="async" loading="lazy" src="/makerspace/fr-CA/assets/images/Assembly4-515b3a4e1a99b022dfffe7e43e38f5b2.jpg" width="614" height="461" class="img_ev3q"></p>
+<h1>Robot Assembly – Attaching motor wires and power supply</h1>
+<ul>
+<li class="">Attach motor wires and power supply to crickit</li>
+<li class="">Screw the motor wire leads into the ports.</li>
+<li class="">Black, Red, Black, Red</li>
+<li class="">Run the power supply under the body and up to the power supply port</li>
+</ul>
+<p><img decoding="async" loading="lazy" src="/makerspace/fr-CA/assets/images/Assembly5-fa0b945324a86fa66d6d13dc5fb53350.jpg" width="579" height="434" class="img_ev3q"></p>
+<h1>Infrared Remote Assembly</h1>
+<p><strong>Supplies Needed:</strong></p>
+<ul>
+<li class="">Battery pack</li>
+<li class="">AAA batteries</li>
+<li class="">CPX microchip</li>
+<li class="">Copper tape</li>
+<li class="">Pen</li>
+<li class="">Cardboard</li>
+</ul>
+<p><strong>Steps:</strong></p>
+<ul>
+<li class="">Run copper tape from sensor A1 – STOP</li>
+<li class="">Run copper tape from sensor A2 – FORWARD</li>
+<li class="">Run copper tape from sensor A3 – LEFT</li>
+<li class="">Run copper tape from sensor A6 – RIGHT</li>
+<li class="">Run copper tape from sensor A7 - BACKWARD</li>
+</ul>
+<p><img decoding="async" loading="lazy" src="/makerspace/fr-CA/assets/images/Assembly6-056af60c016132bb4cee8f50ead21a3d.jpg" width="564" height="441" class="img_ev3q"></p>
+<h1>Final Code</h1>
+<p><a href="https://makecode.adafruit.com/63713-87319-45072-61482" target="_blank" rel="noopener noreferrer" class="">Final Project Code</a></p>
+<p><img decoding="async" loading="lazy" src="/makerspace/fr-CA/assets/images/Lesson56-0f9e3c873e67a3fda8e87d5506426e87.png" width="1594" height="841" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" src="/makerspace/fr-CA/assets/images/Lesson57-f4cb4167428b2b2eb152259007b61a22.png" width="1539" height="644" class="img_ev3q"></p></div></article><nav class="content"><ul class="exercise-nav"><li><a rel="prev" href="/makerspace/fr-CA/exercises/makecode/robotics/E5/">← <!-- -->Exercice 5 | Crickit</a></li><li><a rel="next" href="/makerspace/fr-CA/exercises/makecode/robotics/E7/">Exercice 7 | Functions<!-- --> →</a></li></ul></nav></main></div><footer class="footer-main"><div class="content">Merci ! Nous espérons que vous avez trouvé ce que vous cherchiez. N&#x27;hésitez pas à contribuer via<!-- --> <a href="https://github.com/MorganStanley/cpx-training" target="_blank" rel="noreferrer">GitHub</a>.</div></footer></div>
+</body>
+</html>

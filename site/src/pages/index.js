@@ -1,103 +1,98 @@
+// The Gatsby home template: the title Hero, then three full-screen panels.
 import React from 'react';
-import { Link } from 'gatsby';
+import Link from '@docusaurus/Link';
+import useBaseUrl from '@docusaurus/useBaseUrl';
+import Layout from '@theme/Layout';
+import { translate } from '@docusaurus/Translate';
+import Hero from '@site/src/components/Hero';
 
-import Hero from '../components/hero';
-import Layout from '../components/layout';
-import PageHead from '../components/head';
-import { getLocaleFromPath, getLocalePath } from '../i18n';
-
-const SiteIndex = ({ location }) => {
-  const locale = getLocaleFromPath(location?.pathname);
-
+function Panel({ className, title, to, children }) {
+  // Always prepend the base URL: /makerspace/ (Make a Makerspace) is the same
+  // as the base URL, and Docusaurus would otherwise link it to the home page.
+  const href = useBaseUrl(to, { forcePrependBaseUrl: true });
   return (
-    <Layout location={location}>
-      <div className="home-main">
-        <Hero
-          title="Building Community Through Code"
-          subtitle="Intro to Programming"
-        />
-        <article className="hero hero-learn">
-          <img
-            src="images/student-computer.jpg"
-            className="background-image"
-            alt="Student with CPX Board"
-          />
-          <div className="pane">
-            <header className="content">
-              <h2>
-                <span className="cpx-title">
-                  <Link to={getLocalePath('/exercises', locale)}>Learn to code</Link>
-                </span>
-              </h2>
-            </header>
-            <section className="content">
-              <span className="cpx-title">
-                An interactive introduction to coding. Learn the basics through
-                simple exercises designed to inspire.
-              </span>
-            </section>
-          </div>
-        </article>
-        <article className="hero hero-teach">
-          <div className="pane">
-            <img
-              src="images/chelci-beth.jpg"
-              className="background-image"
-              alt="Presenters"
-            />
-            <div className="pane">
-              <header className="content">
-                <h2>
-                  <span className="cpx-title">
-                    <Link to={getLocalePath('/teach', locale)}>Teach</Link>
-                  </span>
-                </h2>
-              </header>
-              <section className="content">
-                <span className="cpx-title">
-                  Learn how to encourage and inspire young coders as a volunteer
-                  in a CPX Training Workshop.
-                </span>
-              </section>
-            </div>
-          </div>
-        </article>
-        <article className="hero hero-make-a-makerspace">
-          <img
-            src="images/teacher-student.jpg"
-            className="background-image"
-            alt="Student and Teacher"
-          />
-          <div className="pane">
-            <header className="content">
-              <h2>
-                <span className="cpx-title">
-                  <Link to={getLocalePath('/makerspace', locale)}>
-                    Make a Makerspace
-                  </Link>
-                </span>
-              </h2>
-            </header>
-            <section className="content">
-              <span className="cpx-title">
-                Learn what it takes to create a Makerspace for your community.
-              </span>
-            </section>
-          </div>
-        </article>
+    <article className={`hero ${className}`}>
+      <div className="pane">
+        <header className="content">
+          <h2>
+            <span className="cpx-title">
+              <Link to={href} autoAddBaseUrl={false}>
+                {title}
+              </Link>
+            </span>
+          </h2>
+        </header>
+        <section className="content">
+          <span className="cpx-title">{children}</span>
+        </section>
       </div>
+    </article>
+  );
+}
+
+export default function Home() {
+  const title = translate({
+    id: 'home.title',
+    message: 'Building Community Through Code',
+  });
+  return (
+    <Layout
+      title={title}
+      description={translate({
+        id: 'home.description',
+        message: 'Learn to code with Circuit Playground Express',
+      })}
+    >
+      <main className="body-main">
+        <div className="home-main">
+          <Hero
+            title={title}
+            subtitle={translate({
+              id: 'home.subtitle',
+              message: 'Intro to Programming',
+            })}
+          />
+          <Panel
+            className="hero-learn"
+            title={translate({
+              id: 'home.learn.title',
+              message: 'Learn to code',
+            })}
+            to="/exercises/"
+          >
+            {translate({
+              id: 'home.learn.text',
+              message:
+                'An interactive introduction to coding. Learn the basics through simple exercises designed to inspire.',
+            })}
+          </Panel>
+          <Panel
+            className="hero-teach"
+            title={translate({ id: 'home.teach.title', message: 'Teach' })}
+            to="/teach/"
+          >
+            {translate({
+              id: 'home.teach.text',
+              message:
+                'Learn how to encourage and inspire young coders as a volunteer in a CPX Training Workshop.',
+            })}
+          </Panel>
+          <Panel
+            className="hero-make-a-makerspace"
+            title={translate({
+              id: 'home.makerspace.title',
+              message: 'Make a Makerspace',
+            })}
+            to="/makerspace/"
+          >
+            {translate({
+              id: 'home.makerspace.text',
+              message:
+                'Learn what it takes to create a Makerspace for your community.',
+            })}
+          </Panel>
+        </div>
+      </main>
     </Layout>
   );
-};
-
-export default SiteIndex;
-
-export const Head = ({ data }) => (
-  <PageHead title="Home">
-    <meta
-      name="description"
-      content="Introduction to programming with Adafruit's Circuit Playground
-                Express"
-    />
-  </PageHead>
-);
+}

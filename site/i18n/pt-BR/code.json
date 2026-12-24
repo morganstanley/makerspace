@@ -1,0 +1,94 @@
+{
+  "nav.learn": {
+    "message": "Aprender",
+    "description": "Header link: Learn"
+  },
+  "nav.teach": {
+    "message": "Ensinar",
+    "description": "Header link: Teach"
+  },
+  "nav.makerspace": {
+    "message": "Criar um Makerspace",
+    "description": "Header link: Make a Makerspace"
+  },
+  "nav.about": {
+    "message": "Sobre",
+    "description": "Header link: About"
+  },
+  "nav.language": {
+    "message": "Idioma",
+    "description": "Label of the language menu"
+  },
+  "footer.message": {
+    "message": "Obrigado! Esperamos que você tenha encontrado o que procurava. Sinta-se à vontade para contribuir via",
+    "description": "Footer text before the GitHub link"
+  },
+  "footer.github": {
+    "message": "GitHub",
+    "description": "Footer link to GitHub"
+  },
+  "exercise.level": {
+    "message": "Nível",
+    "description": "Heading prefix: Level N"
+  },
+  "exercise.exercise": {
+    "message": "Exercício",
+    "description": "Previous/next link prefix: Exercise N"
+  },
+  "summaryCard.computer": {
+    "message": "Computador",
+    "description": "SummaryCard label"
+  },
+  "summaryCard.microprocessor": {
+    "message": "Microprocessador",
+    "description": "SummaryCard label"
+  },
+  "summaryCard.language": {
+    "message": "Linguagem",
+    "description": "SummaryCard label"
+  },
+  "notFound.title": {
+    "message": "404 Não Encontrado",
+    "description": "404 page heading"
+  },
+  "notFound.message": {
+    "message": "Desculpe, a URL que você está procurando parece estar faltando. Confira o mapa do site abaixo para encontrar sua página.",
+    "description": "404 page text"
+  },
+  "home.title": {
+    "message": "Construindo comunidade através do código",
+    "description": "Homepage title"
+  },
+  "home.subtitle": {
+    "message": "Introdução à programação",
+    "description": "Homepage subtitle"
+  },
+  "home.description": {
+    "message": "Aprenda a programar com o Circuit Playground Express",
+    "description": "Homepage meta description"
+  },
+  "home.learn.title": {
+    "message": "Aprender a programar",
+    "description": "Home panel title: Learn to code"
+  },
+  "home.learn.text": {
+    "message": "Uma introdução interativa à programação. Aprenda o básico com exercícios simples criados para inspirar.",
+    "description": "Home panel text under Learn to code"
+  },
+  "home.teach.title": {
+    "message": "Ensinar",
+    "description": "Home panel title: Teach"
+  },
+  "home.teach.text": {
+    "message": "Saiba como incentivar e inspirar jovens programadores como voluntário em um Workshop de Treinamento CPX.",
+    "description": "Home panel text under Teach"
+  },
+  "home.makerspace.title": {
+    "message": "Criar um Makerspace",
+    "description": "Home panel title: Make a Makerspace"
+  },
+  "home.makerspace.text": {
+    "message": "Descubra o que é preciso para criar um Makerspace para a sua comunidade.",
+    "description": "Home panel text under Make a Makerspace"
+  }
+}

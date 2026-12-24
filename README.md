@@ -10,14 +10,14 @@ This repository houses the materials that support the Morgan Stanley Makerspace 
 
 | Path | Contents |
 | --- | --- |
-| `site/` | [GatsbyJS](https://www.gatsbyjs.org) source for the website. Pages live in `site/content/` in English (`en-US`), French (`fr-CA`) and Portuguese (`pt-BR`) |
+| `site/` | [Docusaurus](https://docusaurus.io) source for the website, in English (`en-US`), French (`fr-CA`) and Portuguese (`pt-BR`). See [`site/README.md`](site/README.md) |
 | `code/` | Raw source files for the exercises, organised by level and lesson |
 | `.github/workflows/` | CI that builds the site on pull requests and deploys it when changes land on `main` |
 | `cspell.json` | Spelling configuration (English and French) |
 
 ## Learning tracks
 
-Exercise pages are under `site/content/en-US/exercises/`.
+Exercise pages are under `site/exercises/`; translations are under `site/i18n/`.
 
 | Track | Platform | Grades |
 | --- | --- | --- |

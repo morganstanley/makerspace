@@ -12,28 +12,35 @@ defaults:
 permissions:
   contents: write
 
+# Deploy one commit at a time, in order, so an older build that finishes
+# late can't overwrite a newer one on gh-pages.
+concurrency:
+  group: gh-pages-deploy
+  cancel-in-progress: false
+
 jobs:
   build:
-    strategy:
-      matrix:
-        node-version: [24.x]
-
     runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@v7
-      - name: Use Node.js ${{ matrix.node-version }}
+      - name: Use Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: ${{ matrix.node-version }}
+          node-version-file: 'site/.nvmrc'
           cache: 'npm'
           cache-dependency-path: './site/package-lock.json'
+      - name: Use npm 12
+        run: npm install -g npm@12
       - run: npm ci
+      - run: npm test
       - run: npm run build
+      - name: Check that every live page is still built
+        run: npm run check-urls
       - name: Deploy
         uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: gh-pages
-          build_dir: docs
+          build_dir: site/build
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

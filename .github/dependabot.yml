@@ -4,15 +4,16 @@
 # https://docs.github.com/github/administering-a-repository/configuration-options-for-dependency-updates
 
 version: 2
+
 updates:
   - package-ecosystem: npm
     directory: /site
     schedule:
       interval: 'monthly'
     groups:
-      gatsby:
+      docusaurus: # core, preset and plugins must stay on the same version
         patterns:
-          - 'gatsby*'
+          - '@docusaurus/*'
 
   - package-ecosystem: github-actions
     directory: /

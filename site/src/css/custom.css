@@ -1,0 +1,831 @@
+/*
+ * The Makerspace styles, carried over unchanged from the Gatsby site
+ * (global, style, hero-images, summary-card and mobile), preceded by the
+ * Infima settings that let them apply as before. Infima is the CSS
+ * framework Docusaurus loads first; its rules for headings, links, .hero
+ * and spacing would otherwise change the look.
+ */
+
+/* ---------- Infima: defer to the Makerspace styles ---------- */
+:root {
+  --ifm-font-family-base: 'Inter', 'Roboto', Arial, sans-serif;
+  --ifm-heading-font-family: var(--ifm-font-family-base);
+  /* The code font of dracula-prism, the Gatsby site's code theme. */
+  --ifm-font-family-monospace:
+    'PT Mono', Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
+  --ifm-color-primary: #2563eb;
+  --ifm-link-hover-decoration: none;
+  --ifm-hero-background-color: transparent;
+  --ifm-paragraph-margin-bottom: 1em;
+  --ifm-list-left-padding: 40px;
+  /* Code as gatsby-remark-prismjs drew it: body size, 1.5 lines, 1em padding. */
+  --ifm-code-font-size: 100%;
+  --ifm-pre-line-height: 1.5;
+  --ifm-pre-padding: 1em;
+}
+html,
+body {
+  -webkit-font-smoothing: auto;
+  -moz-osx-font-smoothing: auto;
+}
+/* Browser defaults, as the Gatsby site had: headings inherit the body's
+   line height, and sizes are relative (Infima sets its own). */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: inherit;
+}
+h1 {
+  font-size: 2em;
+}
+h4 {
+  font-size: 1em;
+}
+h5 {
+  font-size: 0.83em;
+}
+h6 {
+  font-size: 0.67em;
+}
+p {
+  margin: 1em 0;
+}
+ul,
+ol {
+  margin: 1em 0;
+}
+li > ul,
+li > ol {
+  margin: 0;
+}
+hr {
+  height: 0;
+  margin: 0.5em 0;
+  border: 1px inset;
+  background: none;
+}
+/* Infima's .hero is a padded flex box; the Makerspace hero is a full-screen photo. */
+article.hero {
+  display: block;
+  padding: 0;
+  color: inherit;
+}
+/* Gatsby wrapped every page in div.main (style.css: .main li). */
+.main-wrapper li {
+  margin: 0.5rem 0;
+}
+/* Infima sizes boxes with border-box; the footer's padding came on top of its min-height. */
+footer.footer-main {
+  box-sizing: content-box;
+}
+/* The footer follows the content, rather than sitting at the bottom of the window. */
+div.main-wrapper {
+  flex: 0 0 auto;
+}
+/* Markdown images: gatsby-remark-images capped them at 590px (it left GIFs alone). */
+.main-wrapper p > img:not([src$='.gif']) {
+  max-width: min(100%, 590px);
+}
+/* Code blocks: the spacing gatsby-remark-prismjs had. */
+/* (Docusaurus's own code-block rule loads later, hence .main-wrapper.) */
+.main-wrapper .theme-code-block {
+  margin-top: 2rem;
+  margin-bottom: 0.5em;
+}
+/* Inline code in the Dracula colours, as the Gatsby site had. */
+:not(pre) > code {
+  padding: 4px 7px;
+  border: 0;
+  border-radius: 0.3em;
+  vertical-align: baseline;
+  color: #f8f8f2;
+  background: #282a36;
+}
+/* Infima indents and recolours blockquotes; the browser defaults applied before. */
+blockquote {
+  margin: 1em 40px;
+  padding-right: 0;
+  color: inherit;
+}
+
+/* ---------- global.css ---------- */
+/* Ensure headings always start on a new line and have spacing */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  display: block;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+:root {
+  --main-bg: #f5f7fa;
+  --secondary-bg: #eaf4fb;
+  --tertiary-bg: #2563eb;
+  --dark-bg: #0a2540;
+  --main-text: #1a202c;
+  --secondary-text: #2563eb;
+  --tertiary-text: #60a5fa;
+  --accent: #ff5f87;
+  --alternate-text-bg: #fff;
+  --alternate-font: 'Inter', 'Roboto', Arial, sans-serif;
+  --more-alternate-font: 'Inter', 'Roboto', Arial, sans-serif;
+  --shadow: 0 4px 24px rgba(60, 72, 88, 0.08);
+  --shadow-hover: 0 8px 32px rgba(60, 72, 88, 0.16);
+  --transition: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+body {
+  background: linear-gradient(
+    120deg,
+    var(--main-bg) 60%,
+    var(--secondary-bg) 100%
+  );
+  color: var(--main-text);
+  font-family: var(--alternate-font);
+  margin: 0;
+  padding: 0;
+  line-height: 1.75em;
+  font-size: 1.1rem;
+}
+
+a {
+  color: var(--tertiary-bg);
+  text-decoration: none;
+  font-weight: 500;
+  transition:
+    color var(--transition),
+    box-shadow var(--transition);
+  border-radius: 4px;
+  padding: 0.25em 0.5em;
+}
+
+a:visited {
+  color: var(--accent);
+}
+
+a:hover,
+a:focus {
+  color: var(--accent);
+}
+/* Visually hidden utility for accessibility */
+.visually-hidden {
+  position: absolute !important;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap;
+}
+
+/* Avatar/profile image */
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(60, 72, 88, 0.12);
+  transition:
+    box-shadow var(--transition),
+    transform var(--transition);
+}
+.avatar:hover {
+  box-shadow: var(--shadow-hover);
+  transform: scale(1.08) rotate(-2deg);
+}
+
+/* Loading spinner */
+.spinner {
+  border: 4px solid var(--secondary-bg);
+  border-top: 4px solid var(--accent);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  animation: spin 1s linear infinite;
+  margin: 1rem auto;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Animated card pop effect */
+.card {
+  animation: cardPopIn 0.7s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+@keyframes cardPopIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.95) translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Section fade-in effect */
+.section {
+  animation: fadeInSection 0.8s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+@keyframes fadeInSection {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive container and cards */
+@media (max-width: 767px) {
+  .container,
+  .card,
+  .section {
+    padding: 1rem;
+    margin: 0.5rem;
+  }
+}
+
+h2 {
+  font-size: 2.5rem;
+  line-height: 2.7rem;
+  font-weight: 700;
+  color: var(--tertiary-bg);
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--secondary-text);
+}
+
+blockquote {
+  border-left: 5px solid var(--accent);
+  padding-left: 1.5rem;
+  margin-bottom: 2rem;
+  background: var(--secondary-bg);
+  font-style: italic;
+}
+
+ul li {
+  padding: 0;
+  margin: 0.5rem 0;
+  list-style-type: disc;
+  font-size: 1rem;
+}
+
+footer {
+  min-height: 8rem;
+  background: var(--dark-bg);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+/* Focus states for accessibility */
+a:focus,
+.button:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Container utility */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Section backgrounds */
+.section {
+  background: var(--secondary-bg);
+  border-radius: 12px;
+  padding: 2rem 1rem;
+  margin-bottom: 2rem;
+}
+
+/* Spacing utilities */
+.mt-2 {
+  margin-top: 2rem;
+}
+.mb-2 {
+  margin-bottom: 2rem;
+}
+.pt-2 {
+  padding-top: 2rem;
+}
+.pb-2 {
+  padding-bottom: 2rem;
+}
+
+/* Form elements */
+input,
+select,
+textarea {
+  font-family: var(--alternate-font);
+  border: 1px solid var(--tertiary-bg);
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  background: #fff;
+  transition: border-color 0.2s;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--accent);
+}
+
+/* Table styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+  background: #fff;
+}
+th,
+td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--secondary-bg);
+  text-align: left;
+}
+th {
+  background: var(--tertiary-bg);
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Card styles */
+.card {
+  background: var(--secondary-bg);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 24px rgba(60, 72, 88, 0.08);
+  transition: box-shadow 0.2s;
+}
+.card:hover {
+  box-shadow: 0 6px 24px rgba(60, 72, 88, 0.12);
+}
+
+/* Button styles */
+.button {
+  background: var(--tertiary-bg);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.button:hover {
+  background: #174ea6;
+  color: #eaf4fb;
+}
+
+/* ---------- style.css ---------- */
+/*
+ * Developed to use CSS grid and flexbox
+ *
+ * https://css-tricks.com/snippets/css/complete-guide-grid/
+ * https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+ *
+ **/
+
+.content {
+  width: 75%;
+  margin: 0 auto;
+}
+
+.body-main {
+  background-color: var(--secondary-bg);
+  margin: 0;
+  padding: 0 0 3rem 0;
+}
+
+.header-main .content {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-end;
+}
+
+.header-main h1 {
+  width: auto;
+}
+
+.header-nav {
+  flex-grow: 2;
+  text-align: right;
+}
+
+.header-nav ul {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: flex-end;
+  margin: 0;
+  padding: 0;
+}
+
+.header-nav-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.header-nav ul li {
+  list-style-type: none;
+  margin: 1rem;
+  padding: 0;
+}
+
+.header-nav ul li:last-of-type {
+  margin-right: 0;
+}
+
+.language-selector {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Pages */
+
+header.content {
+  margin-bottom: 0.25rem;
+}
+
+h3,
+h2 {
+  display: inline-block;
+  font-family: var(--more-alternate-font);
+  color: var(--tertiary-text);
+  background: var(--alternate-text-bg);
+  margin-bottom: 0.5rem;
+}
+
+h3::after,
+h2::after {
+  display: block;
+}
+
+h3 {
+  color: var(--secondary-text);
+}
+
+h4 {
+  color: var(--secondary-text);
+}
+
+article.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.home-main article:nth-of-type(even),
+.exercises article:nth-of-type(even) {
+  background-color: var(--secondary-bg);
+}
+
+.home-main article:nth-of-type(odd),
+.exercises article:nth-of-type(odd) {
+  background-color: var(--main-bg);
+}
+
+article.hero .pane {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 40vh;
+  width: 100%;
+  padding: 30vh 0;
+}
+
+article .talking-points {
+  background-color: #676767;
+}
+
+article.content .grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+article.content .column {
+  padding: 1rem;
+}
+
+article .column h3 {
+  color: #5041ad;
+}
+
+article .highlights {
+  font-family: var(--alternate-font);
+  font-size: 1.5rem;
+  color: var(--primary-text);
+}
+
+article.hero .pane section.content span {
+  font-size: 2rem;
+  color: var(--tertiary-text);
+}
+
+article.hero h2,
+article.hero h3 {
+  color: var(--secondary-text);
+  font-size: 3rem;
+  background: none;
+}
+
+article.hero .pane section.content span.cpx-title,
+article h2 span.cpx-title,
+article h3 span.cpx-title {
+  background: var(--dark-bg);
+  font-family: var(--alternate-font);
+}
+
+/* Home page panel titles: all four in the pink accent. The three that are
+   links look like the plain top title: no link padding, the heading's weight,
+   the same pink once visited, and an underline on hover. */
+.home-main article.hero h2 span.cpx-title,
+.home-main article.hero h2 span.cpx-title a,
+.home-main article.hero h2 span.cpx-title a:visited {
+  color: var(--accent);
+}
+
+.home-main article.hero h2 span.cpx-title a {
+  font-weight: inherit;
+  padding: 0;
+  border-radius: 0;
+}
+
+.home-main article.hero h2 span.cpx-title a:hover,
+.home-main article.hero h2 span.cpx-title a:focus {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.exercise-main {
+  padding: 2rem 0;
+}
+
+.exercise-main img {
+  display: block;
+  margin: 2rem auto;
+}
+
+img.makecode {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+ul.exercise-nav {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: flex-end;
+  margin: 0;
+  padding: 2rem 0 4rem 0;
+}
+
+ul.exercise-nav li {
+  flex-grow: 1;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul.exercise-nav li:last-of-type {
+  text-align: right;
+}
+
+.main li {
+  margin: 0.5rem 0;
+}
+
+.footer-main {
+  padding-top: 2rem;
+  margin: 0;
+  color: var(--tertiary-text);
+  background: var(--dark-bg);
+}
+
+.exercise-main {
+  display: flex;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+.exercise-nav {
+  margin-top: 2rem;
+  flex-grow: 1;
+  min-width: 250px;
+}
+
+.nav ul {
+  margin: 1rem 0 0 0;
+  padding: 0;
+}
+
+.nav ul li {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+.nav ul li.current > a {
+  font-weight: bold;
+}
+
+.exercise-content {
+  flex-grow: 2;
+}
+
+.exercise-content > h2,
+.exercise-content > h3,
+.exercise-content > h4 {
+  margin-top: var(--spacing-section);
+}
+
+.exercise-content-nav ul {
+  margin: 0 0 1rem 1rem;
+}
+
+@media (max-width: 767px) {
+  .content {
+    width: 95%;
+  }
+
+  .exercise-main,
+  .exercise-content {
+    display: block;
+  }
+
+  .exercise-nav {
+    display: none;
+  }
+}
+
+/* Gatsby Overrides */
+.gatsby-highlight {
+  margin-top: 2rem;
+}
+
+/* ---------- hero-images.css ---------- */
+article.hero {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-image: url('../../static/images/circuitplaygroundexpress.jpg');
+}
+
+article.hero .background-image {
+  margin: -20000px -20000px;
+}
+
+article.hero {
+  background-image: url('../../static/images/circuitplaygroundexpress.jpg');
+}
+
+article.hero.hero-learn {
+  background-image: url('../../static/images/student-computer.jpg');
+}
+
+article.hero.hero-teach {
+  background-image: url('../../static/images/chelci-beth.jpg');
+}
+
+article.hero.hero-make-a-makerspace {
+  background-image: url('../../static/images/teacher-student.jpg');
+}
+
+.exercises-main article.hero {
+  background-image: url('../../static/images/desk.jpg');
+}
+
+.setup-main article.hero {
+  background-image: url('../../static/images/happy.jpg');
+}
+
+.continue-main article.hero {
+  background-image: url('../../static/images/laughing.jpg');
+}
+
+article.hero.hero-about-makerspace {
+  background-image: url('../../static/images/happy2.jpg');
+}
+
+.curriculum-main article.hero {
+  background-image: url('../../static/images/desk.jpg');
+}
+
+.trainer-main article.hero {
+  background-image: url('../../static/images/chelci-beth.jpg');
+}
+
+.makerspace-main article.hero {
+  background-image: url('../../static/images/learning.jpg');
+}
+
+.makerspace-main article.hero.case-change {
+  background-image: url('../../static/images/circuitplaygroundexpress.jpg');
+}
+
+/* ---------- summary-card.css ---------- */
+.summary-card dt,
+.summary-card dd {
+  display: inline-block;
+}
+.summary-card dt {
+  font-weight: bold;
+  width: 200px;
+  text-align: right;
+}
+.summary-card dt::after {
+  content: ':';
+}
+.summary-card dd {
+  margin: 0;
+  padding: 0.5rem;
+  width: 400px;
+}
+
+@media (max-width: 767px) {
+  .summary-card dt,
+  .summary-card dd {
+    display: block;
+  }
+  .summary-card dt {
+    font-weight: bold;
+    width: auto;
+    text-align: left;
+  }
+  .summary-card dt::after {
+    content: ':';
+  }
+  .summary-card dd {
+    margin: 0 0 1rem 0;
+    padding: 0;
+    width: auto;
+  }
+}
+
+/* ---------- mobile.css ---------- */
+@media (max-width: 767px) {
+  .header-main .content {
+    display: block;
+  }
+  .header-main .content h1 {
+    text-align: center;
+  }
+  .header-nav {
+    display: block;
+    flex-grow: unset;
+    text-align: center;
+  }
+  .header-nav ul {
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+  .header-nav-controls {
+    display: block;
+  }
+  .language-selector {
+    display: inline-flex;
+    margin-bottom: 1rem;
+  }
+  article.hero h2,
+  article.hero h3 {
+    font-size: 2.5rem;
+  }
+  article.hero .pane section.content span {
+    font-size: 1.5rem;
+  }
+  article.hero .pane {
+    padding-top: 2rem;
+  }
+  article.content .grid {
+    display: block;
+  }
+  blockquote {
+    margin-left: 0;
+  }
+}

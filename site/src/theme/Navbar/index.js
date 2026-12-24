@@ -30,7 +30,12 @@ export default function Navbar() {
       path: '/about/',
     },
   ];
-  const linkPaths = links.map((l) => useBaseUrl(l.path));
+  // The Make a Makerspace page is /makerspace/, the same as the base URL, so
+  // Docusaurus would treat it as already prefixed and link to the home page.
+  // Always prepend the base URL, and stop Link from adding it again.
+  const linkPaths = links.map((l) =>
+    useBaseUrl(l.path, { forcePrependBaseUrl: true })
+  );
 
   function onLocaleChange(event) {
     window.location.assign(
@@ -60,7 +65,8 @@ export default function Navbar() {
                         ? 'nav-link-current'
                         : 'nav-link'
                     }
-                    to={path}
+                    to={linkPaths[i]}
+                    autoAddBaseUrl={false}
                   >
                     {label}
                   </Link>

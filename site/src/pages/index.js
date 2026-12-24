@@ -1,18 +1,24 @@
 // The Gatsby home template: the title Hero, then three full-screen panels.
 import React from 'react';
 import Link from '@docusaurus/Link';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import Layout from '@theme/Layout';
 import { translate } from '@docusaurus/Translate';
 import Hero from '@site/src/components/Hero';
 
 function Panel({ className, title, to, children }) {
+  // Always prepend the base URL: /makerspace/ (Make a Makerspace) is the same
+  // as the base URL, and Docusaurus would otherwise link it to the home page.
+  const href = useBaseUrl(to, { forcePrependBaseUrl: true });
   return (
     <article className={`hero ${className}`}>
       <div className="pane">
         <header className="content">
           <h2>
             <span className="cpx-title">
-              <Link to={to}>{title}</Link>
+              <Link to={href} autoAddBaseUrl={false}>
+                {title}
+              </Link>
             </span>
           </h2>
         </header>

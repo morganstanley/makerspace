@@ -563,6 +563,21 @@ article h3 span.cpx-title {
   font-family: var(--alternate-font);
 }
 
+/* Panel titles that are links look like the plain title in the top panel:
+   no link padding, the heading's weight and colour, even once visited. */
+article.hero h2 span.cpx-title a,
+article.hero h2 span.cpx-title a:visited {
+  color: inherit;
+  font-weight: inherit;
+  padding: 0;
+  border-radius: 0;
+}
+
+article.hero h2 span.cpx-title a:hover,
+article.hero h2 span.cpx-title a:focus {
+  color: var(--accent);
+}
+
 .exercise-main {
   padding: 2rem 0;
 }

@@ -66,5 +66,29 @@
   "home.description": {
     "message": "Apprendre à programmer avec Circuit Playground Express",
     "description": "Homepage meta description"
+  },
+  "home.learn.title": {
+    "message": "Apprendre à programmer",
+    "description": "Home panel title: Learn to code"
+  },
+  "home.learn.text": {
+    "message": "Une introduction interactive à la programmation. Apprenez les bases grâce à des exercices simples conçus pour inspirer.",
+    "description": "Home panel text under Learn to code"
+  },
+  "home.teach.title": {
+    "message": "Enseigner",
+    "description": "Home panel title: Teach"
+  },
+  "home.teach.text": {
+    "message": "Découvrez comment encourager et inspirer les jeunes programmeurs en tant que bénévole dans un atelier de formation CPX.",
+    "description": "Home panel text under Teach"
+  },
+  "home.makerspace.title": {
+    "message": "Créer un Makerspace",
+    "description": "Home panel title: Make a Makerspace"
+  },
+  "home.makerspace.text": {
+    "message": "Découvrez ce qu'il faut pour créer un Makerspace dans votre communauté.",
+    "description": "Home panel text under Make a Makerspace"
   }
 }

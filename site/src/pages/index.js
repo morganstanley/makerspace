@@ -46,20 +46,44 @@ export default function Home() {
               message: 'Intro to Programming',
             })}
           />
-          <Panel className="hero-learn" title="Learn to code" to="/exercises/">
-            An interactive introduction to coding. Learn the basics through
-            simple exercises designed to inspire.
+          <Panel
+            className="hero-learn"
+            title={translate({
+              id: 'home.learn.title',
+              message: 'Learn to code',
+            })}
+            to="/exercises/"
+          >
+            {translate({
+              id: 'home.learn.text',
+              message:
+                'An interactive introduction to coding. Learn the basics through simple exercises designed to inspire.',
+            })}
           </Panel>
-          <Panel className="hero-teach" title="Teach" to="/teach/">
-            Learn how to encourage and inspire young coders as a volunteer in a
-            CPX Training Workshop.
+          <Panel
+            className="hero-teach"
+            title={translate({ id: 'home.teach.title', message: 'Teach' })}
+            to="/teach/"
+          >
+            {translate({
+              id: 'home.teach.text',
+              message:
+                'Learn how to encourage and inspire young coders as a volunteer in a CPX Training Workshop.',
+            })}
           </Panel>
           <Panel
             className="hero-make-a-makerspace"
-            title="Make a Makerspace"
+            title={translate({
+              id: 'home.makerspace.title',
+              message: 'Make a Makerspace',
+            })}
             to="/makerspace/"
           >
-            Learn what it takes to create a Makerspace for your community.
+            {translate({
+              id: 'home.makerspace.text',
+              message:
+                'Learn what it takes to create a Makerspace for your community.',
+            })}
           </Panel>
         </div>
       </main>

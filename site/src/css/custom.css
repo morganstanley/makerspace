@@ -563,19 +563,25 @@ article h3 span.cpx-title {
   font-family: var(--alternate-font);
 }
 
-/* Panel titles that are links look like the plain title in the top panel:
-   no link padding, the heading's weight and colour, even once visited. */
-article.hero h2 span.cpx-title a,
-article.hero h2 span.cpx-title a:visited {
-  color: inherit;
+/* Home page panel titles: all four in the pink accent. The three that are
+   links look like the plain top title: no link padding, the heading's weight,
+   the same pink once visited, and an underline on hover. */
+.home-main article.hero h2 span.cpx-title,
+.home-main article.hero h2 span.cpx-title a,
+.home-main article.hero h2 span.cpx-title a:visited {
+  color: var(--accent);
+}
+
+.home-main article.hero h2 span.cpx-title a {
   font-weight: inherit;
   padding: 0;
   border-radius: 0;
 }
 
-article.hero h2 span.cpx-title a:hover,
-article.hero h2 span.cpx-title a:focus {
+.home-main article.hero h2 span.cpx-title a:hover,
+.home-main article.hero h2 span.cpx-title a:focus {
   color: var(--accent);
+  text-decoration: underline;
 }
 
 .exercise-main {

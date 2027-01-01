@@ -48,6 +48,12 @@ Role uma mensagem na tela de LEDs do micro:bit.
 
 Faça o micro:bit mostrar uma saudação quando você pressionar A:
 
+![Blocos MakeCode em inglês: ao iniciar, mostrar o texto Hi](./show-string-en.png)
+
+Esta imagem mostra **mostrar texto** dentro de **ao iniciar**. Para este crachá, coloque-o dentro do evento do botão.
+
+🔗 [MakeCode: tutorial do crachá com nome](https://makecode.microbit.org/projects/name-tag) · [Créditos da imagem e da lição](/exercises/makecode/robotics/cutebot/)
+
 1. Em **Entrada**, encontre **quando o botão A for pressionado**. Ele inicia o programa quando A é pressionado.
 2. Em **Básico**, encontre **mostrar texto** e coloque-o dentro do evento. Ele rola o texto pelos LEDs.
 3. Teste a saudação no simulador e depois troque pelo seu nome.

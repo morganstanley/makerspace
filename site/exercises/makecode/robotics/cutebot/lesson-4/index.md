@@ -369,7 +369,13 @@ Everyone puts their robot on the start line, holds a notebook in front of it, an
 
 ### Optional competition: sensor navigator
 
-Turn the final project into a team challenge without making speed the only way to win. Set up a wide course on the floor with soft obstacles and a clear finish box. Keep robots on the floor, use low speed, and have one student ready to stop each robot.
+Turn the final project into a team challenge without making speed the only way to win. Set up a wide course on the floor with lightweight cardboard boxes and a clear finish box. Test that the sonar detects the flat sides. Keep robots on the floor, use low speed, and have one student ready to switch off each robot.
+
+The [Mars rover in Lesson 3](/exercises/makecode/robotics/cutebot/lesson-3/#33-mars-rover) is a starting point for combining sonar, reversing, and turning:
+
+![MakeCode blocks for the Mars rover: detect an obstacle, reverse and turn, otherwise drive forward](../lesson-3/l3-3-solution.png)
+
+🔗 [ELECFREAKS: Cutebot Pro extension and examples](https://github.com/elecfreaks/pxt-cutebot-pro)
 
 Build the course in small steps:
 

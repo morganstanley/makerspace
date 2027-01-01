@@ -57,6 +57,8 @@ description: Escolha o projeto de exemplo que mais lhe interessa e comece já!
 
 Crie um dado que mostre um número de 1 a 6 quando você agitar o micro:bit:
 
+🔗 [MakeCode: tutorial do dado com imagens dos blocos e simulador](https://makecode.microbit.org/projects/dice)
+
 1. Em **Entrada**, encontre **ao agitar**. Esse evento inicia o código quando o micro:bit detecta um movimento.
 2. Em **Matemática**, encontre **escolher aleatório de 0 a 10** e mude os limites para **1** e **6**. O bloco aleatório escolhe um resultado possível.
 3. Em **Básico**, encontre **mostrar número** e coloque o bloco aleatório no espaço do número.

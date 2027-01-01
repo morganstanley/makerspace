@@ -35,6 +35,10 @@ A small programmable computer designed to teach coding and electronics.
 
 Build a tiny program that shows a smile when button A is pressed:
 
+![MakeCode blocks: when button A is pressed, show a happy icon](../../../makecode/robotics/cutebot/lesson-1/l1-3-example.png)
+
+🔗 [MakeCode: on button pressed](https://makecode.microbit.org/reference/input/on-button-pressed) · [Picture and lesson credits](/exercises/makecode/robotics/cutebot/)
+
 1. In the **Input** drawer, find **on button A pressed**. This event waits for a button press.
 2. In **Basic**, find **show icon** and snap it inside the event. It gives the micro:bit something visible to do.
 3. Choose a smile icon, then test it in the simulator and on your micro:bit.

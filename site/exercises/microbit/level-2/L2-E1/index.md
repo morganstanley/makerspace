@@ -48,6 +48,12 @@ Scroll a message on the micro:bit LED screen.
 
 Make the micro:bit show a greeting when you press A:
 
+![MakeCode blocks: on start, show the text Hi](../../../makecode/robotics/cutebot/lesson-1/l1-2-example.png)
+
+This picture shows **show string** inside **on start**. For this badge, place it inside the button event instead.
+
+🔗 [MakeCode: Name Tag tutorial](https://makecode.microbit.org/projects/name-tag) · [Picture and lesson credits](/exercises/makecode/robotics/cutebot/)
+
 1. Find **on button A pressed** in **Input**. It starts the program when A is pressed.
 2. Find **show string** in **Basic** and place it inside the event. It scrolls text across the LEDs.
 3. Test the greeting in the simulator, then change it to your name.

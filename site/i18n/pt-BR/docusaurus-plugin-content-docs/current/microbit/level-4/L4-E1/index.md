@@ -89,21 +89,21 @@ Agite o seu micro:bit para jogar pedra, papel ou tesoura e competir com amigos!
 
 ### Mini projeto guiado: faça do micro:bit seu adversário
 
-Construam juntos a primeira versão antes de abrir o link do projeto. Uma pessoa agita o micro:bit; as outras escolhem pedra, papel ou tesoura. Joguem várias rodadas e anotem os pontos.
+Sigam juntos o [tutorial de pedra-papel-tesoura do MakeCode](https://makecode.microbit.org/projects/rock-paper-scissors): ele mostra cada bloco e inclui um simulador. Uma pessoa agita o micro:bit; as outras escolhem pedra, papel ou tesoura. Joguem várias rodadas e anotem os pontos.
 
 1. Em **Entrada**, escolha **ao agitar**. A agitação é o evento que inicia uma rodada.
-2. Em **Matemática**, escolha **escolher aleatório de 0 a 2**. Os três números representam pedra, papel e tesoura.
-3. Em **Lógica**, adicione **se / senão se / senão** para verificar o número: 0 significa pedra, 1 papel e 2 tesoura.
+2. Em **Variáveis**, crie uma variável chamada `hand`. Dentro de **ao agitar**, defina `hand` como **escolher aleatório de 1 a 3** de **Matemática**. Ela guarda uma única escolha durante toda a rodada.
+3. Em **Lógica**, adicione **se / senão se / senão** para verificar `hand`: 1 significa pedra, 2 papel e 3 tesoura.
 4. Em **Básico**, coloque **mostrar texto** ou **mostrar ícone** em cada ramificação para o micro:bit revelar sua escolha.
 
-Leiam cada linha em voz alta: “Quando agitado, escolha um número aleatório; se for 0, mostre pedra; caso contrário, verifique a próxima opção.” O bloco **se** toma uma decisão, e cada ramificação contém um resultado diferente.
+Leiam cada linha em voz alta: “Quando agitado, guarde um número aleatório; se for 1, mostre pedra; caso contrário, verifique a próxima opção.” O bloco **se** toma uma decisão, e cada ramificação contém um resultado diferente.
 
 **Precisa de ajuda?** Comece apenas com **ao agitar** e um resultado fixo. Depois adicione o bloco aleatório e, por fim, as três opções.  
 **Pronto para avançar?** Adicione um sinal de início ou uma tabela de pontos, ou mude a exibição para que todos reconheçam os símbolos. Façam um torneio amigável e também deem um ponto pela explicação dos blocos.
 
 ### Encontre os blocos
 
-No MakeCode, abra a gaveta indicada em cada etapa: **Entrada** para o evento de agitação, **Matemática** para a escolha aleatória, **Lógica** para as decisões e **Básico** para a exibição. Adicione um bloco por vez e teste a cada mudança.
+No MakeCode, abra a gaveta indicada em cada etapa: **Entrada** para o evento de agitação, **Variáveis** para guardar a escolha, **Matemática** para a escolha aleatória, **Lógica** para as decisões e **Básico** para a exibição. Adicione um bloco por vez e teste a cada mudança.
 
 ### Verificação rápida
 

@@ -57,6 +57,8 @@ description: Choisissez le projet d’exemple qui vous intéresse le plus et plo
 
 Créez un dé qui affiche un nombre de 1 à 6 lorsque vous secouez le micro:bit :
 
+🔗 [MakeCode : tutoriel du dé avec images des blocs et simulateur](https://makecode.microbit.org/projects/dice)
+
 1. Dans **Entrée**, trouvez **lors d’une secousse**. Cet événement démarre le code quand le micro:bit détecte une secousse.
 2. Dans **Maths**, trouvez **choisir au hasard de 0 à 10** et remplacez les limites par **1** et **6**. Le bloc aléatoire choisit un résultat possible.
 3. Dans **Base**, trouvez **montrer nombre** et placez le bloc aléatoire dans son emplacement pour le nombre.

@@ -48,6 +48,12 @@ Faites défiler un message sur l’écran LED du micro:bit.
 
 Faites afficher un message par le micro:bit lorsque vous appuyez sur A :
 
+![Blocs MakeCode : au démarrage, montrer le texte Hi](../../../makecode/robotics/cutebot/lesson-1/l1-2-example.png)
+
+Cette image montre **montrer la chaîne** dans **au démarrage**. Pour ce badge, placez-le plutôt dans l’événement du bouton.
+
+🔗 [MakeCode : tutoriel badge de nom](https://makecode.microbit.org/projects/name-tag) · [Crédits de l’image et de la leçon](/exercises/makecode/robotics/cutebot/)
+
 1. Dans **Entrée**, trouvez **lorsque le bouton A est pressé**. Il démarre le programme lorsque A est pressé.
 2. Dans **Base**, trouvez **montrer la chaîne** et placez-le dans l’événement. Il fait défiler le texte sur les DEL.
 3. Testez le message dans le simulateur, puis remplacez-le par votre nom.

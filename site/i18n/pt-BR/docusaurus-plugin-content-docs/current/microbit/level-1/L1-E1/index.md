@@ -35,6 +35,10 @@ Um pequeno computador programável projetado para ensinar programação e eletr�
 
 Monte um pequeno programa que mostre um sorriso quando você pressionar A:
 
+![Blocos MakeCode em inglês: quando o botão A é pressionado, mostrar um sorriso](./button-icon-en.png)
+
+🔗 [MakeCode: botão pressionado](https://makecode.microbit.org/reference/input/on-button-pressed) · [Créditos da imagem e da lição](/exercises/makecode/robotics/cutebot/)
+
 1. Na gaveta **Entrada**, encontre **quando o botão A for pressionado**. Esse evento espera o toque em um botão.
 2. Em **Básico**, encontre **mostrar ícone** e encaixe-o dentro do evento. Ele dá ao micro:bit algo para exibir.
 3. Escolha um sorriso e teste no simulador e no seu micro:bit.

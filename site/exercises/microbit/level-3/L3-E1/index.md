@@ -57,6 +57,8 @@ description: Choose the sample project that most interests you and dig in!
 
 Build a simple dice that displays a number from 1 to 6 when you shake the micro:bit:
 
+🔗 [MakeCode: Dice tutorial with block pictures and simulator](https://makecode.microbit.org/projects/dice)
+
 1. In **Input**, find **on shake**. It starts the code when the micro:bit detects a shake.
 2. In **Math**, find **pick random 0 to 10** and change the ends to **1** and **6**. Random chooses a different possible result.
 3. In **Basic**, find **show number** and place the random-number block in its number slot.

@@ -35,6 +35,10 @@ Un petit ordinateur programmable conçu pour enseigner la programmation et l’�
 
 Créez un petit programme qui affiche un sourire lorsque vous appuyez sur A :
 
+![Blocs MakeCode : lorsque le bouton A est pressé, montrer un sourire](../../../makecode/robotics/cutebot/lesson-1/l1-3-example.png)
+
+🔗 [MakeCode : bouton pressé](https://makecode.microbit.org/reference/input/on-button-pressed) · [Crédits de l’image et de la leçon](/exercises/makecode/robotics/cutebot/)
+
 1. Dans le tiroir **Entrée**, trouvez **lorsque le bouton A est pressé**. Cet événement attend l’appui sur un bouton.
 2. Dans **Base**, trouvez **montrer l’icône** et placez-le dans l’événement. Il donne au micro:bit quelque chose à afficher.
 3. Choisissez un sourire, puis testez-le dans le simulateur et sur votre micro:bit.

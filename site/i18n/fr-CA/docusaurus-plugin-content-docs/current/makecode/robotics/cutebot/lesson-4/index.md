@@ -369,7 +369,13 @@ Tout le monde pose son robot sur la ligne de départ, tient un cahier devant lui
 
 ### Concours facultatif : navigateur à capteur
 
-Transformez le projet final en défi d’équipe sans faire de la vitesse le seul critère de victoire. Installez au sol un parcours large avec des obstacles souples et une zone d’arrivée bien visible. Gardez les robots au sol, utilisez une vitesse lente et demandez à un élève de pouvoir arrêter chaque robot.
+Transformez le projet final en défi d’équipe sans faire de la vitesse le seul critère de victoire. Installez au sol un parcours large avec des boîtes en carton légères et une zone d’arrivée bien visible. Vérifiez que le sonar détecte leurs faces plates. Gardez les robots au sol, utilisez une vitesse lente et demandez à un élève de pouvoir éteindre chaque robot.
+
+Le [rover martien de la leçon 3](/exercises/makecode/robotics/cutebot/lesson-3/#33-rover-martien) est un point de départ pour combiner sonar, marche arrière et rotation :
+
+![Blocs MakeCode du rover martien : détecter un obstacle, reculer et tourner, sinon avancer](../lesson-3/l3-3-solution.png)
+
+🔗 [ELECFREAKS : extension Cutebot Pro et exemples](https://github.com/elecfreaks/pxt-cutebot-pro)
 
 Construisez le parcours par petites étapes :
 

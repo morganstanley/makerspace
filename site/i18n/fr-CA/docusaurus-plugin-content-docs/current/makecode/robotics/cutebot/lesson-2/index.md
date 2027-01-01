@@ -176,8 +176,9 @@ input.onButtonPressed(Button.A, function () {
 
 Créez une chorégraphie : tourner dans un sens, puis dans l’autre, trois fois de suite. Changez la couleur des phares à chaque mouvement et terminez par un cœur.
 
-- Nouveau bloc : **répéter 4 fois** dans Boucles. Changez-le en 3.
-- Les mouvements dans le répéter se font encore et encore. Ceux qui suivent, une seule fois.
+- Trouvez **répéter 4 fois** dans le tiroir **Boucles** et remplacez 4 par 3. Cette boucle sert à répéter un nombre précis de fois et évite de copier trois fois les mêmes mouvements.
+- Placez les deux rotations dans **répéter**. Les mouvements à l’intérieur reviennent à chaque tour; ceux après la boucle se font une seule fois.
+- Essayez d’abord une rotation sans boucle, puis ajoutez **répéter** pour voir à quoi elle sert.
 
 #### Les blocs dont vous aurez besoin
 

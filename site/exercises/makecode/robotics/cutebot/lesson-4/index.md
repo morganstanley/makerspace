@@ -367,5 +367,21 @@ Everyone puts their robot on the start line, holds a notebook in front of it, an
 
 > **Say:** “Four lessons ago, you made a heart beat. Today your robot can see you, decide what to do and follow you. Some robots in warehouses and hospitals do exactly this, with the same idea you just built.”
 
+### Optional competition: sensor navigator
+
+Turn the final project into a team challenge without making speed the only way to win. Set up a wide course on the floor with soft obstacles and a clear finish box. Keep robots on the floor, use low speed, and have one student ready to stop each robot.
+
+Build the course in small steps:
+
+1. **Drive:** use the wheel-speed block from **Cutebot Pro** to move forward to a marked line, then stop.
+2. **Sense:** use the sonar block and an **if / else** from **Logic** to stop when an obstacle is close.
+3. **Turn:** use opposite wheel speeds to pivot, then drive forward again.
+4. **Combine:** repeat the sensor check and movement until the robot reaches the finish. Change one value at a time and test again.
+
+**Need a hand?** Start with the drive step and add one sensor rule at a time; the teacher can mark the course with fewer, wider turns.  
+**Ready for more?** Add a second obstacle, tune the distance threshold, or use a **repeat** block from **Loops** for a route with a fixed number of turns.
+
+Score teams for safe stops, reaching the finish, reliable runs, and explaining what the sonar, condition, and wheel-speed blocks each do. Rotate driver, block-finder, and tester roles between attempts so everyone practices locating blocks and reasoning about them. A slower robot that follows its sensor rules reliably can beat a fast but unpredictable one.
+
 ---
 [← Lesson 3](/exercises/makecode/robotics/cutebot/lesson-3/) [Troubleshooting →](/exercises/makecode/robotics/cutebot/troubleshooting/)

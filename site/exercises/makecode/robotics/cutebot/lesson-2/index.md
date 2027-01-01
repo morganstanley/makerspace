@@ -176,8 +176,9 @@ input.onButtonPressed(Button.A, function () {
 
 Choreograph a dance: spin one way, then the other way, three times in a row. Change the headlight colours on every move, and finish with a heart.
 
-- New block: **repeat 4 times** from Loops. Change it to 3.
-- Moves inside the repeat happen again and again. Moves after it happen once.
+- Find **repeat 4 times** in the **Loops** drawer and change it to 3. Use it because the dance has a fixed number of repetitions; it saves copying the same moves three times.
+- Put both spins inside **repeat**. Moves inside repeat run each time; moves after it run once.
+- Try one spin without the loop first, then add repeat. This makes the loop’s job visible.
 
 #### Blocks you’ll need
 

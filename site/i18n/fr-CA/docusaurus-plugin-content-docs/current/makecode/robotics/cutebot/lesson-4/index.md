@@ -367,5 +367,21 @@ Tout le monde pose son robot sur la ligne de départ, tient un cahier devant lui
 
 > **Dites :** « Il y a quatre séances, vous avez fait battre un cœur. Aujourd’hui, votre robot vous voit, décide quoi faire et vous suit. Certains robots dans les entrepôts et les hôpitaux font exactement cela, avec la même idée que celle que vous venez de construire. »
 
+### Concours facultatif : navigateur à capteur
+
+Transformez le projet final en défi d’équipe sans faire de la vitesse le seul critère de victoire. Installez au sol un parcours large avec des obstacles souples et une zone d’arrivée bien visible. Gardez les robots au sol, utilisez une vitesse lente et demandez à un élève de pouvoir arrêter chaque robot.
+
+Construisez le parcours par petites étapes :
+
+1. **Avancer :** utilisez le bloc de vitesse des roues dans **Cutebot Pro** pour avancer jusqu’à une ligne, puis arrêter le robot.
+2. **Détecter :** utilisez le sonar et un bloc **si / sinon** de **Logique** pour vous arrêter lorsqu’un obstacle est proche.
+3. **Tourner :** utilisez des vitesses opposées pour pivoter, puis avancer de nouveau.
+4. **Assembler :** répétez la vérification du sonar et les mouvements jusqu’à l’arrivée. Changez une seule valeur à la fois et testez de nouveau.
+
+**Besoin d’aide ?** Commencez par l’étape d’avancement et ajoutez une règle de capteur à la fois; l’enseignant peut prévoir moins de virages et les élargir.  
+**Prêt pour la suite ?** Ajoutez un obstacle, ajustez la distance seuil ou utilisez **répéter** dans **Boucles** pour un parcours avec un nombre fixe de virages.
+
+Attribuez des points pour les arrêts sécuritaires, l’arrivée, la fiabilité et l’explication des blocs sonar, condition et vitesse des roues. Faites tourner les rôles de conducteur, de chercheur de blocs et de testeur. Un robot plus lent qui suit ses règles de capteur de façon fiable peut battre un robot rapide mais imprévisible.
+
 ---
 [← Leçon 3](/exercises/makecode/robotics/cutebot/lesson-3/) [Dépannage →](/exercises/makecode/robotics/cutebot/troubleshooting/)

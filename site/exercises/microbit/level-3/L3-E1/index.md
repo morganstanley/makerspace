@@ -52,3 +52,21 @@ description: Choose the sample project that most interests you and dig in!
 - Try combining loops with conditions
 - Test new blocks in the MakeCode playground
 - Read values from `input.acceleration()`, `input.temperature()`, and more
+
+## Guided mini-build: shake-to-roll dice
+
+Build a simple dice that displays a number from 1 to 6 when you shake the micro:bit:
+
+1. In **Input**, find **on shake**. It starts the code when the micro:bit detects a shake.
+2. In **Math**, find **pick random 0 to 10** and change the ends to **1** and **6**. Random chooses a different possible result.
+3. In **Basic**, find **show number** and place the random-number block in its number slot.
+4. Test with the simulator or shake the real micro:bit. If the result is ever outside 1–6, check the numbers in the Math block.
+
+**Need a hand?** First make **on shake** show a fixed number. Then replace that number with **pick random**.  
+**Ready for more?** Add a short shake animation before the final number, or keep score on paper and run a class dice tournament.
+
+### Quick check
+
+- Where is the shake event, and why is it an event?
+- Why does the random block use 1 and 6?
+- What does **show number** do with the value it receives?

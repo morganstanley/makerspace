@@ -87,6 +87,30 @@ Shake your micro:bit to play Rock, Paper, or Scissors and compete with friends!
 - Shake gesture detection
 - Icon display
 
+### Guided build: make the micro:bit your opponent
+
+Build the first version together before opening the project link. One person shakes the micro:bit; everyone else chooses rock, paper, or scissors. Play several rounds and keep score.
+
+1. In **Input**, choose **on shake**. The shake is the event that starts a round.
+2. In **Math**, choose **pick random 0 to 2**. The three possible numbers stand for rock, paper, and scissors.
+3. In **Logic**, add **if / else if / else** to check the number: 0 means rock, 1 means paper, and 2 means scissors.
+4. In **Basic**, put **show string** or **show icon** inside each branch so the micro:bit reveals its choice.
+
+Read each line aloud: “When shaken, choose a random number; if it is 0, show rock; otherwise check the next choice.” The **if** block makes a decision, and its branches each hold a different result.
+
+**Need a hand?** Start with just **on shake** and one fixed result. Then add the random block; finally add the three choices.  
+**Ready for more?** Add a start signal or a score tracker, or change the display so your symbols are easy for the whole room to recognize. Teams can compete in a short round-robin, but award a point for explaining the blocks as well as winning.
+
+### Find the blocks
+
+In the MakeCode editor, open the drawer named in each step: **Input** for the shake event, **Math** for random choice, **Logic** for decisions, and **Basic** for the display. Start with one block at a time and test after each change.
+
+### Quick check
+
+- Why do we need three random outcomes?
+- Which block checks which outcome was chosen?
+- What would happen if the display blocks were outside the decision branches?
+
 ### Group Collaboration Tips
 
 - Assign roles: programmer, tester, documenter, presenter

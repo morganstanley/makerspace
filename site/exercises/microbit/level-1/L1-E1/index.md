@@ -30,3 +30,22 @@ A small programmable computer designed to teach coding and electronics.
 2. Go to [MakeCode for micro:bit](https://makecode.microbit.org/)
 3. Click **New Project**
 4. Start coding and run your program
+
+## Mini mission: make a button badge
+
+Build a tiny program that shows a smile when button A is pressed:
+
+1. In the **Input** drawer, find **on button A pressed**. This event waits for a button press.
+2. In **Basic**, find **show icon** and snap it inside the event. It gives the micro:bit something visible to do.
+3. Choose a smile icon, then test it in the simulator and on your micro:bit.
+
+**If you want a smaller first step:** just add **show icon** to **on start** and test it.  
+**If you finish early:** add a button B event with a different icon and explain how the two events differ.
+
+The colored drawers in MakeCode group blocks by purpose. Ask your partner to point to the drawer before searching; say what the block is for before adding it.
+
+### Quick check
+
+- Which block waits for an action from a person?
+- Which block makes a picture appear?
+- What changes if you move **show icon** outside the button event?

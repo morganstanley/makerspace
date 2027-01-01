@@ -52,3 +52,21 @@ description: Escolha o projeto de exemplo que mais lhe interessa e comece já!
 - Tente combinar loops com condições
 - Teste novos blocos no playground MakeCode
 - Leia valores de `input.acceleration()`, `input.temperature()` e mais
+
+## Mini projeto guiado: dado acionado por movimento
+
+Crie um dado que mostre um número de 1 a 6 quando você agitar o micro:bit:
+
+1. Em **Entrada**, encontre **ao agitar**. Esse evento inicia o código quando o micro:bit detecta um movimento.
+2. Em **Matemática**, encontre **escolher aleatório de 0 a 10** e mude os limites para **1** e **6**. O bloco aleatório escolhe um resultado possível.
+3. Em **Básico**, encontre **mostrar número** e coloque o bloco aleatório no espaço do número.
+4. Teste no simulador ou agite o micro:bit real. Se o resultado sair de 1 a 6, confira os números do bloco Matemática.
+
+**Precisa de ajuda?** Primeiro faça o evento de agitação mostrar um número fixo. Depois substitua o número por **escolher aleatório**.  
+**Pronto para avançar?** Adicione uma animação curta antes do resultado ou anote os pontos e organize um torneio de dados.
+
+### Verificação rápida
+
+- Onde fica o evento de agitação e por que ele é um evento?
+- Por que o bloco aleatório usa 1 e 6?
+- O que **mostrar número** faz com o valor recebido?

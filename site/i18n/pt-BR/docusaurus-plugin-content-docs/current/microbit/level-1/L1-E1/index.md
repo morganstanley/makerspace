@@ -30,3 +30,22 @@ Um pequeno computador programável projetado para ensinar programação e eletr�
 2. Acesse o [MakeCode para micro:bit](https://makecode.microbit.org/)
 3. Clique em **Novo projeto**
 4. Comece a programar e execute o seu programa
+
+## Mini desafio: crie um crachá com botão
+
+Monte um pequeno programa que mostre um sorriso quando você pressionar A:
+
+1. Na gaveta **Entrada**, encontre **quando o botão A for pressionado**. Esse evento espera o toque em um botão.
+2. Em **Básico**, encontre **mostrar ícone** e encaixe-o dentro do evento. Ele dá ao micro:bit algo para exibir.
+3. Escolha um sorriso e teste no simulador e no seu micro:bit.
+
+**Para começar com uma etapa menor:** adicione apenas **mostrar ícone** a **ao iniciar** e teste.  
+**Para ir além:** adicione um evento para o botão B com outro ícone e explique a diferença entre os eventos.
+
+As gavetas coloridas do MakeCode agrupam os blocos por função. Antes de procurar, peça ao colega que aponte a gaveta e diga para que serve o bloco.
+
+### Verificação rápida
+
+- Qual bloco espera uma ação de alguém?
+- Qual bloco mostra uma imagem?
+- O que acontece se **mostrar ícone** ficar fora do evento do botão?

@@ -30,3 +30,22 @@ Un petit ordinateur programmable conçu pour enseigner la programmation et l’�
 2. Ouvrez [MakeCode pour micro:bit](https://makecode.microbit.org/)
 3. Cliquez sur **Nouveau projet**
 4. Commencez à coder et exécutez votre programme
+
+## Mini-défi : créer un badge à bouton
+
+Créez un petit programme qui affiche un sourire lorsque vous appuyez sur A :
+
+1. Dans le tiroir **Entrée**, trouvez **lorsque le bouton A est pressé**. Cet événement attend l’appui sur un bouton.
+2. Dans **Base**, trouvez **montrer l’icône** et placez-le dans l’événement. Il donne au micro:bit quelque chose à afficher.
+3. Choisissez un sourire, puis testez-le dans le simulateur et sur votre micro:bit.
+
+**Pour commencer plus doucement :** ajoutez seulement **montrer l’icône** à **au démarrage**, puis testez.  
+**Pour aller plus loin :** ajoutez un événement pour le bouton B avec une autre icône et expliquez la différence entre les deux événements.
+
+Les tiroirs colorés de MakeCode regroupent les blocs selon leur rôle. Avant de chercher, demandez à votre partenaire de montrer le tiroir et de dire à quoi sert le bloc.
+
+### Vérification rapide
+
+- Quel bloc attend une action d’une personne ?
+- Quel bloc affiche une image ?
+- Que se passe-t-il si **montrer l’icône** est placé hors de l’événement du bouton ?

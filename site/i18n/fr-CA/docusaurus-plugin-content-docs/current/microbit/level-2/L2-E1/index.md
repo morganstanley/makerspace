@@ -43,3 +43,22 @@ Faites défiler un message sur l’écran LED du micro:bit.
 - Afficher des sorties (LED)
 - Boucles et événements
 - Capteurs de base (température)
+
+## Construire ensemble : un badge avec un nom
+
+Faites afficher un message par le micro:bit lorsque vous appuyez sur A :
+
+1. Dans **Entrée**, trouvez **lorsque le bouton A est pressé**. Il démarre le programme lorsque A est pressé.
+2. Dans **Base**, trouvez **montrer la chaîne** et placez-le dans l’événement. Il fait défiler le texte sur les DEL.
+3. Testez le message dans le simulateur, puis remplacez-le par votre nom.
+
+**Besoin d’aide ?** Commencez seulement par le message; demandez à un partenaire ou à l’enseignant de vous aider à trouver les deux blocs.  
+**Prêt pour la suite ?** Ajoutez **montrer l’icône** après le texte. Prédisez l’ordre avant de tester.
+
+**Pourquoi ces blocs ?** Le bouton est une entrée (ce qui démarre une action); le texte défilant est une sortie (ce que le micro:bit affiche). Dans MakeCode, commencez par le tiroir indiqué et lisez les noms des blocs.
+
+### Vérification rapide
+
+- Dans quel tiroir se trouve l’événement du bouton ?
+- Que se passe-t-il si **montrer la chaîne** est dans **au démarrage** ?
+- Quel nouveau comportement votre bloc supplémentaire a-t-il ajouté ?

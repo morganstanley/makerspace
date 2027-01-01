@@ -52,3 +52,21 @@ description: Choisissez le projet d’exemple qui vous intéresse le plus et plo
 - Essayez de combiner des boucles avec des conditions
 - Testez de nouveaux blocs dans la zone de jeu MakeCode
 - Lisez des valeurs à partir de `input.acceleration()`, `input.temperature()` et plus encore
+
+## Mini-projet guidé : un dé qui réagit à une secousse
+
+Créez un dé qui affiche un nombre de 1 à 6 lorsque vous secouez le micro:bit :
+
+1. Dans **Entrée**, trouvez **lors d’une secousse**. Cet événement démarre le code quand le micro:bit détecte une secousse.
+2. Dans **Maths**, trouvez **choisir au hasard de 0 à 10** et remplacez les limites par **1** et **6**. Le bloc aléatoire choisit un résultat possible.
+3. Dans **Base**, trouvez **montrer nombre** et placez le bloc aléatoire dans son emplacement pour le nombre.
+4. Testez avec le simulateur ou secouez le vrai micro:bit. Si le résultat sort de 1 à 6, vérifiez les nombres du bloc Maths.
+
+**Besoin d’aide ?** Faites d’abord afficher un nombre fixe lors d’une secousse. Remplacez ensuite ce nombre par **choisir au hasard**.  
+**Prêt pour la suite ?** Ajoutez une courte animation avant le résultat ou notez les scores pour organiser un tournoi de dés.
+
+### Vérification rapide
+
+- Où se trouve l’événement de secousse, et pourquoi est-ce un événement ?
+- Pourquoi le bloc aléatoire utilise-t-il 1 et 6 ?
+- Que fait **montrer nombre** avec la valeur reçue ?

@@ -87,6 +87,30 @@ Secouez votre micro:bit pour jouer à pierre, feuille ou ciseaux et défier vos 
 - Détection des gestes de secouement
 - Affichage d’icônes
 
+### Mini-projet guidé : le micro:bit devient votre adversaire
+
+Construisez d’abord une première version ensemble, avant d’ouvrir le lien du projet. Une personne secoue le micro:bit; les autres choisissent pierre, feuille ou ciseaux. Jouez plusieurs manches et notez les points.
+
+1. Dans **Entrée**, choisissez **lors d’une secousse**. La secousse est l’événement qui démarre une manche.
+2. Dans **Maths**, choisissez **choisir au hasard de 0 à 2**. Les trois nombres représentent pierre, feuille et ciseaux.
+3. Dans **Logique**, ajoutez **si / sinon si / sinon** pour vérifier le nombre : 0 représente pierre, 1 feuille et 2 ciseaux.
+4. Dans **Base**, placez **montrer la chaîne** ou **montrer l’icône** dans chaque branche afin que le micro:bit révèle son choix.
+
+Lisez le programme à voix haute : « Lorsqu’il est secoué, choisir un nombre au hasard; s’il vaut 0, montrer pierre; sinon, vérifier le choix suivant. » Le bloc **si** prend une décision et chaque branche contient un résultat différent.
+
+**Besoin d’aide ?** Commencez seulement par **lors d’une secousse** et un résultat fixe. Ajoutez ensuite le bloc aléatoire, puis les trois choix.  
+**Prêt pour la suite ?** Ajoutez un signal de départ ou un tableau de pointage, ou modifiez l’affichage pour que toute la classe reconnaisse les symboles. Organisez un tournoi amical et donnez aussi un point pour l’explication des blocs.
+
+### Trouver les blocs
+
+Dans MakeCode, ouvrez le tiroir indiqué à chaque étape : **Entrée** pour la secousse, **Maths** pour le choix aléatoire, **Logique** pour les décisions et **Base** pour l’affichage. Ajoutez un bloc à la fois et testez après chaque changement.
+
+### Vérification rapide
+
+- Pourquoi faut-il trois résultats aléatoires ?
+- Quel bloc vérifie le résultat choisi ?
+- Que se passerait-il si les blocs d’affichage étaient placés hors des branches de décision ?
+
 ### Conseils de collaboration en groupe
 
 - Assignez des rôles : programmeur, testeur, documentaliste, présentateur

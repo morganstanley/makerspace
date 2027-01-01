@@ -43,3 +43,22 @@ Role uma mensagem na tela de LEDs do micro:bit.
 - Exibir saídas (LEDs)
 - Loops e eventos
 - Sensores básicos (temperatura)
+
+## Construam juntos: um crachá com nome
+
+Faça o micro:bit mostrar uma saudação quando você pressionar A:
+
+1. Em **Entrada**, encontre **quando o botão A for pressionado**. Ele inicia o programa quando A é pressionado.
+2. Em **Básico**, encontre **mostrar texto** e coloque-o dentro do evento. Ele rola o texto pelos LEDs.
+3. Teste a saudação no simulador e depois troque pelo seu nome.
+
+**Precisa de ajuda?** Comece apenas com a saudação; peça a um colega ou professor para ajudar a localizar os dois blocos.  
+**Pronto para avançar?** Adicione **mostrar ícone** depois do texto. Preveja a ordem antes de testar.
+
+**Por que usar esses blocos?** O botão é uma entrada (o que inicia uma ação); o texto rolando é uma saída (o que o micro:bit mostra). No MakeCode, comece pela gaveta indicada e leia os nomes dos blocos.
+
+### Verificação rápida
+
+- Em qual gaveta fica o evento do botão?
+- O que acontece se **mostrar texto** ficar em **ao iniciar**?
+- Que novo comportamento o bloco extra acrescentou?
